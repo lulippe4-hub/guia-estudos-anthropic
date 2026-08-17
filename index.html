@@ -779,6 +779,11 @@
         <span class="nav-label">Ferramenta de busca na web</span>
         <span class="nav-num">12</span>
       </div>
+      <div class="nav-item" data-target="quizTU" onclick="showLesson('quizTU')">
+        <span class="nav-check"></span>
+        <span class="nav-label">📝 Quiz de Revisão</span>
+        <span class="nav-num"></span>
+      </div>
       <div class="nav-item" data-target="glosM4" onclick="showLesson('glosM4')">
         <span class="nav-check"></span>
         <span class="nav-label">🌐 Glossário EN ⇄ PT</span>
@@ -4292,6 +4297,113 @@ blocos de citacao          -> o trecho que embasa cada afirmacao</code></pre><di
       </div>
 
       <button class="mark-btn" id="mark-l37" onclick="toggleDone('l37')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- QUIZ quizTU -->
+    <section class="lesson" id="lesson-quizTU">
+      <div class="breadcrumb"><span class="lang-pt">Uso de Ferramentas · Revisão do módulo</span><span class="lang-en">Tool Use · Module review</span></div>
+      <h2><span class="lang-pt">📝 Quiz de Revisão</span><span class="lang-en">📝 Review Quiz</span></h2>
+      <div class="i18n-pair"><div class="tagline lang-pt">9 perguntas cobrindo as Aulas 01 a 12 do módulo Uso de Ferramentas — baseado no quiz oficial da plataforma</div><div class="tagline lang-en">9 questions covering Lessons 01 to 12 of the Tool Use module — based on the platform's official quiz</div></div>
+
+      <div class="i18n-pair"><div class="quiz-score-banner lang-pt">Responda todas as perguntas e clique em <strong>"Verificar respostas"</strong> no final. As opções corretas ficam marcadas em verde, e a que você escolheu errado (se for o caso) fica em vermelho.</div><div class="quiz-score-banner lang-en">Answer every question and click <strong>"Verificar respostas"</strong> at the end. The correct options are always highlighted in green, and the one you picked incorrectly (if any) is highlighted in red.</div></div>
+
+      <div class="card">
+
+        <div class="mc-question" data-qid="tu1">
+          <div class="i18n-pair"><p><strong>1.</strong><span class="lang-pt"> Você quer que o Claude descubra a previsão do tempo atual em São Paulo — um dado que não existia nos dados de treinamento dele. Quando o Claude decide usar uma ferramenta para resolver isso, o que ele realmente faz?</span></p><p><strong>1.</strong><span class="lang-en">You want Claude to find out the current weather forecast in São Paulo — data that didn't exist in his training data. When Claude decides to use a tool to solve this, what does he actually do?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu1" value="0"><span class="lang-pt">Executa o código da ferramenta diretamente</span><span class="lang-en">Executes the tool's code directly</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu1" value="1"><span class="lang-pt">Solicita que o seu servidor execute a ferramenta e devolva o resultado</span><span class="lang-en">Requests that your server run the tool and return the result</span></label>
+            <label class="mc-option"><input type="radio" name="tu1" value="2"><span class="lang-pt">Acessa a internet sozinho para buscar o dado</span><span class="lang-en">Accesses the internet by himself to fetch the data</span></label>
+            <label class="mc-option"><input type="radio" name="tu1" value="3"><span class="lang-pt">Modifica o próprio código-fonte da aplicação</span><span class="lang-en">Modifies the application's own source code</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu2">
+          <div class="i18n-pair"><p><strong>2.</strong><span class="lang-pt"> O Claude está calculando errado datas com muitos dias de antecedência, mesmo depois de você reescrever o prompt várias vezes de formas mais elaboradas. Qual é a abordagem recomendada pelo curso?</span></p><p><strong>2.</strong><span class="lang-en">Claude keeps miscalculating dates far in the future, even after you rewrite the prompt several times in more elaborate ways. What approach does the course recommend?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu2" value="0"><span class="lang-pt">Adicionar mais exemplos ao prompt (few-shot)</span><span class="lang-en">Add more examples to the prompt (few-shot)</span></label>
+            <label class="mc-option"><input type="radio" name="tu2" value="1"><span class="lang-pt">Reduzir a temperature para 0</span><span class="lang-en">Lower the temperature to 0</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu2" value="2"><span class="lang-pt">Dar ao Claude uma ferramenta que faz esse cálculo de forma confiável, em vez de tentar contornar no prompt</span><span class="lang-en">Give Claude a tool that performs that calculation reliably, instead of trying to work around it in the prompt</span></label>
+            <label class="mc-option"><input type="radio" name="tu2" value="3"><span class="lang-pt">Aumentar o max_tokens da resposta</span><span class="lang-en">Increase the response's max_tokens</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu3">
+          <div class="i18n-pair"><p><strong>3.</strong><span class="lang-pt"> Por que as mensagens de erro lançadas pelas suas funções de ferramenta devem ser descritivas (ex: <code>"unit deve ser 'days', 'hours' ou 'minutes'"</code>) em vez de genéricas (ex: <code>"Error 400"</code>)?</span></p><p><strong>3.</strong><span class="lang-en">Why should the error messages your tool functions raise be descriptive (e.g. <code>"unit must be 'days', 'hours' or 'minutes'"</code>) rather than generic (e.g. <code>"Error 400"</code>)?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu3" value="0"><span class="lang-pt">Porque mensagens longas são exigidas pela API</span><span class="lang-en">Because long messages are required by the API</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu3" value="1"><span class="lang-pt">Porque a mensagem volta para o Claude, que pode lê-la e corrigir a chamada automaticamente na próxima tentativa</span><span class="lang-en">Because the message goes back to Claude, who can read it and automatically correct the call on the next attempt</span></label>
+            <label class="mc-option"><input type="radio" name="tu3" value="2"><span class="lang-pt">Porque isso reduz o número de tokens consumidos</span><span class="lang-en">Because it reduces the number of tokens consumed</span></label>
+            <label class="mc-option"><input type="radio" name="tu3" value="3"><span class="lang-pt">Porque só mensagens descritivas aparecem no log do servidor</span><span class="lang-en">Because only descriptive messages show up in the server log</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu4">
+          <div class="i18n-pair"><p><strong>4.</strong><span class="lang-pt"> Você tem duas ferramentas com nomes parecidos, <code>buscar_chamado</code> e <code>buscar_cliente</code>. Qual parte do esquema JSON é a mais decisiva para o Claude escolher a ferramenta certa entre as duas?</span></p><p><strong>4.</strong><span class="lang-en">You have two similarly named tools, <code>buscar_chamado</code> and <code>buscar_cliente</code>. Which part of the JSON schema is most decisive for Claude picking the right one of the two?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu4" value="0"><span class="lang-pt"><code>name</code></span><span class="lang-en"><code>name</code></span></label>
+            <label class="mc-option"><input type="radio" name="tu4" value="1"><span class="lang-pt"><code>input_schema</code></span><span class="lang-en"><code>input_schema</code></span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu4" value="2"><span class="lang-pt"><code>description</code></span><span class="lang-en"><code>description</code></span></label>
+            <label class="mc-option"><input type="radio" name="tu4" value="3"><span class="lang-pt"><code>required</code></span><span class="lang-en"><code>required</code></span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu5">
+          <div class="i18n-pair"><p><strong>5.</strong><span class="lang-pt"> Depois que o Claude pede uma ferramenta e o seu servidor a executa, em uma mensagem com qual <code>role</code> o bloco <code>tool_result</code> deve ser enviado de volta?</span></p><p><strong>5.</strong><span class="lang-en">After Claude requests a tool and your server runs it, in a message with which <code>role</code> must the <code>tool_result</code> block be sent back?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu5" value="0"><span class="lang-pt">"tool"</span><span class="lang-en">"tool"</span></label>
+            <label class="mc-option"><input type="radio" name="tu5" value="1"><span class="lang-pt">"system"</span><span class="lang-en">"system"</span></label>
+            <label class="mc-option"><input type="radio" name="tu5" value="2"><span class="lang-pt">"assistant"</span><span class="lang-en">"assistant"</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu5" value="3"><span class="lang-pt">"user"</span><span class="lang-en">"user"</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu6">
+          <div class="i18n-pair"><p><strong>6.</strong><span class="lang-pt"> Num loop de conversa com ferramentas, qual valor de <code>stop_reason</code> indica que o Claude parou de gerar texto porque quer que você chame uma ferramenta?</span></p><p><strong>6.</strong><span class="lang-en">In a tool-use conversation loop, which <code>stop_reason</code> value indicates Claude stopped generating text because he wants you to call a tool?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu6" value="0"><span class="lang-pt">"end_turn"</span><span class="lang-en">"end_turn"</span></label>
+            <label class="mc-option"><input type="radio" name="tu6" value="1"><span class="lang-pt">"max_tokens"</span><span class="lang-en">"max_tokens"</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu6" value="2"><span class="lang-pt">"tool_use"</span><span class="lang-en">"tool_use"</span></label>
+            <label class="mc-option"><input type="radio" name="tu6" value="3"><span class="lang-pt">"stop_sequence"</span><span class="lang-en">"stop_sequence"</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu7">
+          <div class="i18n-pair"><p><strong>7.</strong><span class="lang-pt"> Você ativa <em>fine-grained tool calling</em> para receber os argumentos de uma ferramenta em tempo real durante o streaming. O que isso passa a exigir do seu código, que antes era só boa prática?</span></p><p><strong>7.</strong><span class="lang-en">You enable <em>fine-grained tool calling</em> to receive a tool's arguments in real time during streaming. What does this now require from your code, which was previously just a good practice?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu7" value="0"><span class="lang-pt">Usar um modelo diferente do Claude</span><span class="lang-en">Using a different Claude model</span></label>
+            <label class="mc-option"><input type="radio" name="tu7" value="1"><span class="lang-pt">Aumentar o max_tokens da chamada</span><span class="lang-en">Increasing the call's max_tokens</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu7" value="2"><span class="lang-pt">Envolver o <code>json.loads()</code> em <code>try/except</code>, porque a API deixa de validar o JSON para você</span><span class="lang-en">Wrapping <code>json.loads()</code> in <code>try/except</code>, because the API stops validating the JSON for you</span></label>
+            <label class="mc-option"><input type="radio" name="tu7" value="3"><span class="lang-pt">Remover o parâmetro <code>tools</code> da chamada</span><span class="lang-en">Removing the <code>tools</code> parameter from the call</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu8">
+          <div class="i18n-pair"><p><strong>8.</strong><span class="lang-pt"> A Text Editor Tool já traz o schema completo embutido dentro do Claude. Diante disso, o que ainda sobra para você programar?</span></p><p><strong>8.</strong><span class="lang-en">The Text Editor Tool already ships with its complete schema built into Claude. Given that, what is still left for you to program?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu8" value="0"><span class="lang-pt">Nada — a ferramenta funciona sozinha, de ponta a ponta</span><span class="lang-en">Nothing — the tool works entirely on its own, end to end</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu8" value="1"><span class="lang-pt">As funções que de fato leem, escrevem, criam e editam os arquivos — o schema só descreve o que pode ser pedido</span><span class="lang-en">The functions that actually read, write, create and edit the files — the schema only describes what can be requested</span></label>
+            <label class="mc-option"><input type="radio" name="tu8" value="2"><span class="lang-pt">Somente o nome da ferramenta</span><span class="lang-en">Only the tool's name</span></label>
+            <label class="mc-option"><input type="radio" name="tu8" value="3"><span class="lang-pt">O treinamento de um novo modelo</span><span class="lang-en">Training a new model</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="tu9">
+          <div class="i18n-pair"><p><strong>9.</strong><span class="lang-pt"> O que torna a Web Search Tool diferente de todas as outras ferramentas deste módulo?</span></p><p><strong>9.</strong><span class="lang-en">What makes the Web Search Tool different from every other tool in this module?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="tu9" value="0"><span class="lang-pt">Ela não precisa de nenhum schema</span><span class="lang-en">It needs no schema at all</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="tu9" value="1"><span class="lang-pt">O Claude executa a busca inteira sozinho, do lado da Anthropic — você só declara o schema e recebe o resultado já pronto</span><span class="lang-en">Claude runs the entire search himself, on Anthropic's side — you just declare the schema and receive the finished result</span></label>
+            <label class="mc-option"><input type="radio" name="tu9" value="2"><span class="lang-pt">Ela não pode ser combinada com outras ferramentas na mesma conversa</span><span class="lang-en">It cannot be combined with other tools in the same conversation</span></label>
+            <label class="mc-option"><input type="radio" name="tu9" value="3"><span class="lang-pt">Ela só funciona com o modelo Claude Haiku</span><span class="lang-en">It only works with the Claude Haiku model</span></label>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="reveal-btn" onclick="gradeQuizIn('lesson-quizTU', 'quizResultTU')">Verificar respostas</button>
+      <div class="quiz-result" id="quizResultTU"></div>
+
     </section>
 
     <!-- LESSON L38 -->
