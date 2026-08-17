@@ -877,6 +877,11 @@
         <span class="nav-label">Execução de código e Files API</span>
         <span class="nav-num">08</span>
       </div>
+      <div class="nav-item" data-target="quizCC" onclick="showLesson('quizCC')">
+        <span class="nav-check"></span>
+        <span class="nav-label">📝 Quiz de Revisão</span>
+        <span class="nav-num"></span>
+      </div>
     </div>
 
     <div class="module-group">
@@ -935,6 +940,11 @@
         <span class="nav-check" id="check-l66"></span>
         <span class="nav-label">Revisão MCP</span>
         <span class="nav-num">11</span>
+      </div>
+      <div class="nav-item" data-target="quizMCP" onclick="showLesson('quizMCP')">
+        <span class="nav-check"></span>
+        <span class="nav-label">📝 Quiz de Revisão</span>
+        <span class="nav-num"></span>
       </div>
     </div>
 
@@ -998,6 +1008,11 @@
         <span class="nav-check" id="check-l77"></span>
         <span class="nav-label">Fluxos de trabalho vs. agentes</span>
         <span class="nav-num">07</span>
+      </div>
+      <div class="nav-item" data-target="quizAGF" onclick="showLesson('quizAGF')">
+        <span class="nav-check"></span>
+        <span class="nav-label">📝 Quiz de Revisão</span>
+        <span class="nav-num"></span>
       </div>
       <div class="coming-soon">+ novas aulas aparecem aqui conforme avançamos</div>
     </div>
@@ -4817,7 +4832,92 @@ tokens de saida (output)   -> nao e afetado pelo cache</code></pre>
       <button class="mark-btn" id="mark-l45" onclick="toggleDone('l45')">Marcar aula como revisada</button>
     </section>
 
+    <!-- QUIZ DE REVISÃO - CARACTERÍSTICAS DE CLAUDE -->
+    <section class="lesson" id="lesson-quizCC">
+      <div class="breadcrumb"><span class="lang-pt">Características de Claude · Revisão do módulo</span><span class="lang-en">Features of Claude · Module review</span></div>
+      <h2><span class="lang-pt">📝 Quiz de Revisão</span><span class="lang-en">📝 Review Quiz</span></h2>
+      <div class="i18n-pair"><div class="tagline lang-pt">7 perguntas cobrindo as Aulas 01 a 08 do módulo Características de Claude — baseado no quiz oficial da plataforma</div><div class="tagline lang-en">7 questions covering Lessons 01 to 08 of the Features of Claude module — based on the platform's official quiz</div></div>
 
+      <div class="i18n-pair"><div class="quiz-score-banner lang-pt">Responda todas as perguntas e clique em <strong>"Verificar respostas"</strong> no final. As opções corretas ficam marcadas em verde, e a que você escolheu errado (se for o caso) fica em vermelho.</div><div class="quiz-score-banner lang-en">Answer every question and click <strong>"Verificar respostas"</strong> at the end. The correct options are always highlighted in green, and the one you picked incorrectly (if any) is highlighted in red.</div></div>
+
+      <div class="card">
+
+        <div class="mc-question" data-qid="cc1">
+          <div class="i18n-pair"><p><strong>1.</strong><span class="lang-pt"> Para que serve a API de Arquivos?</span></p><p><strong>1.</strong><span class="lang-en"> What is the Files API used for?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="cc1" value="0"><span class="lang-pt">Verificando arquivos em busca de vírus e malware.</span><span class="lang-en">Scanning files for viruses and malware.</span></label>
+            <label class="mc-option"><input type="radio" name="cc1" value="1"><span class="lang-pt">Compressão de arquivos grandes para reduzir custos da API.</span><span class="lang-en">Compressing large files to reduce API costs.</span></label>
+            <label class="mc-option"><input type="radio" name="cc1" value="2"><span class="lang-pt">Converter arquivos entre diferentes formatos automaticamente.</span><span class="lang-en">Automatically converting files between different formats.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc1" value="3"><span class="lang-pt">Carregar arquivos antecipadamente e referenciá-los posteriormente em vez de codificá-los diretamente nas mensagens.</span><span class="lang-en">Uploading files ahead of time and referencing them later instead of encoding them directly in messages.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc2">
+          <div class="i18n-pair"><p><strong>2.</strong><span class="lang-pt"> Você está fazendo várias requisições com a mesma solicitação de sistema extensa. Que recurso tornaria suas requisições mais rápidas e baratas?</span></p><p><strong>2.</strong><span class="lang-en"> You're making several requests with the same long system prompt. Which feature would make your requests faster and cheaper?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="cc2" value="0"><span class="lang-pt">Processamento de PDF</span><span class="lang-en">PDF processing</span></label>
+            <label class="mc-option"><input type="radio" name="cc2" value="1"><span class="lang-pt">Citações</span><span class="lang-en">Citations</span></label>
+            <label class="mc-option"><input type="radio" name="cc2" value="2"><span class="lang-pt">Pensamento expandido</span><span class="lang-en">Extended thinking</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc2" value="3"><span class="lang-pt">Cache de prompt (cache imediato)</span><span class="lang-en">Prompt caching</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc3">
+          <div class="i18n-pair"><p><strong>3.</strong><span class="lang-pt"> Qual é o principal objetivo das citações em Claude?</span></p><p><strong>3.</strong><span class="lang-en"> What is the main goal of Citations in Claude?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc3" value="0"><span class="lang-pt">Para criar um rastro claro desde a resposta de Claude até partes específicas dos documentos originais.</span><span class="lang-en">To create a clear trail from Claude's answer back to specific parts of the original documents.</span></label>
+            <label class="mc-option"><input type="radio" name="cc3" value="1"><span class="lang-pt">Para comprimir documentos grandes e acelerar o processamento.</span><span class="lang-en">To compress large documents and speed up processing.</span></label>
+            <label class="mc-option"><input type="radio" name="cc3" value="2"><span class="lang-pt">Contar o número de palavras em um documento.</span><span class="lang-en">To count the number of words in a document.</span></label>
+            <label class="mc-option"><input type="radio" name="cc3" value="3"><span class="lang-pt">Para gerar automaticamente notas de rodapé para artigos acadêmicos.</span><span class="lang-en">To automatically generate footnotes for academic papers.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc4">
+          <div class="i18n-pair"><p><strong>4.</strong><span class="lang-pt"> Quando Claude usa o pensamento expandido, quais são as duas partes que você obtém na resposta?</span></p><p><strong>4.</strong><span class="lang-en"> When Claude uses extended thinking, what are the two parts you get back in the response?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc4" value="0"><span class="lang-pt">Processo de raciocínio e resposta final</span><span class="lang-en">Reasoning process and final answer</span></label>
+            <label class="mc-option"><input type="radio" name="cc4" value="1"><span class="lang-pt">Problema e solução</span><span class="lang-en">Problem and solution</span></label>
+            <label class="mc-option"><input type="radio" name="cc4" value="2"><span class="lang-pt">Entrada e saída</span><span class="lang-en">Input and output</span></label>
+            <label class="mc-option"><input type="radio" name="cc4" value="3"><span class="lang-pt">Pergunta e resposta</span><span class="lang-en">Question and answer</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc5">
+          <div class="i18n-pair"><p><strong>5.</strong><span class="lang-pt"> Você quer que Claude analise um documento PDF. Qual a principal diferença em relação ao envio de uma imagem?</span></p><p><strong>5.</strong><span class="lang-en"> You want Claude to analyse a PDF document. What's the main difference compared to sending an image?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc5" value="0"><span class="lang-pt">Altere o tipo para "documento" e o tipo de mídia para "application/pdf".</span><span class="lang-en">Change the type to "document" and the media type to "application/pdf".</span></label>
+            <label class="mc-option"><input type="radio" name="cc5" value="1"><span class="lang-pt">Os PDFs têm um custo de processamento mais elevado.</span><span class="lang-en">PDFs have a higher processing cost.</span></label>
+            <label class="mc-option"><input type="radio" name="cc5" value="2"><span class="lang-pt">Você só pode enviar texto, não imagens, em PDFs.</span><span class="lang-en">You can only send text, not images, inside PDFs.</span></label>
+            <label class="mc-option"><input type="radio" name="cc5" value="3"><span class="lang-pt">Os arquivos PDF exigem permissão especial.</span><span class="lang-en">PDF files require special permission.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc6">
+          <div class="i18n-pair"><p><strong>6.</strong><span class="lang-pt"> Qual é a principal limitação da ferramenta de execução de código de Claude?</span></p><p><strong>6.</strong><span class="lang-en"> What is the main limitation of Claude's code execution tool?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="cc6" value="0"><span class="lang-pt">Ele só pode executar código JavaScript.</span><span class="lang-en">It can only run JavaScript code.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc6" value="1"><span class="lang-pt">Não possui acesso à rede e é executado em um contêiner isolado.</span><span class="lang-en">It has no network access and runs inside an isolated container.</span></label>
+            <label class="mc-option"><input type="radio" name="cc6" value="2"><span class="lang-pt">Isso exige que os usuários forneçam seu próprio ambiente de execução.</span><span class="lang-en">It requires users to provide their own execution environment.</span></label>
+            <label class="mc-option"><input type="radio" name="cc6" value="3"><span class="lang-pt">Ele só consegue processar arquivos de texto.</span><span class="lang-en">It can only process text files.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="cc7">
+          <div class="i18n-pair"><p><strong>7.</strong><span class="lang-pt"> Você deseja armazenar em cache o prompt do sistema. Qual é o requisito mínimo para que o cache funcione?</span></p><p><strong>7.</strong><span class="lang-en"> You want to cache the system prompt. What's the minimum requirement for the cache to work?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="cc7" value="0"><span class="lang-pt">Você deve fazer pelo menos 5 solicitações.</span><span class="lang-en">You must make at least 5 requests.</span></label>
+            <label class="mc-option"><input type="radio" name="cc7" value="1"><span class="lang-pt">Você deve usar o pensamento expandido.</span><span class="lang-en">You must use extended thinking.</span></label>
+            <label class="mc-option"><input type="radio" name="cc7" value="2"><span class="lang-pt">O conteúdo deve ter menos de 500 tokens.</span><span class="lang-en">The content must have fewer than 500 tokens.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="cc7" value="3"><span class="lang-pt">O conteúdo deve ter pelo menos 1024 tokens.</span><span class="lang-en">The content must have at least 1,024 tokens.</span></label>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="reveal-btn" onclick="gradeQuizIn('lesson-quizCC', 'quizResultCC')">Verificar respostas</button>
+      <div class="quiz-result" id="quizResultCC"></div>
+
+    </section>
 
 
 
@@ -5970,6 +6070,83 @@ Prompts                -> controlados pelo USUARIO
       <button class="mark-btn" id="mark-l66" onclick="toggleDone('l66')">Marcar aula como revisada</button>
     </section>
 
+    <!-- QUIZ DE REVISÃO - PROTOCOLO DE CONTEXTO DO MODELO (MCP) -->
+    <section class="lesson" id="lesson-quizMCP">
+      <div class="breadcrumb"><span class="lang-pt">Protocolo de Contexto do Modelo · Revisão do módulo</span><span class="lang-en">Model Context Protocol · Module review</span></div>
+      <h2><span class="lang-pt">📝 Quiz de Revisão</span><span class="lang-en">📝 Review Quiz</span></h2>
+      <div class="i18n-pair"><div class="tagline lang-pt">6 perguntas cobrindo as Aulas 01 a 11 do módulo Protocolo de Contexto do Modelo — baseado no quiz oficial da plataforma</div><div class="tagline lang-en">6 questions covering Lessons 01 to 11 of the Model Context Protocol module — based on the platform's official quiz</div></div>
+
+      <div class="i18n-pair"><div class="quiz-score-banner lang-pt">Responda todas as perguntas e clique em <strong>"Verificar respostas"</strong> no final. As opções corretas ficam marcadas em verde, e a que você escolheu errado (se for o caso) fica em vermelho.</div><div class="quiz-score-banner lang-en">Answer every question and click <strong>"Verificar respostas"</strong> at the end. The correct options are always highlighted in green, and the one you picked incorrectly (if any) is highlighted in red.</div></div>
+
+      <div class="card">
+
+        <div class="mc-question" data-qid="mcp1">
+          <div class="i18n-pair"><p><strong>1.</strong><span class="lang-pt"> Você criou um servidor MCP e deseja testar suas ferramentas antes de conectá-las ao Claude. Qual a melhor maneira de fazer isso?</span></p><p><strong>1.</strong><span class="lang-en"> You've built an MCP server and want to test its tools before connecting them to Claude. What's the best way to do that?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp1" value="0"><span class="lang-pt">Não é preciso testar as ferramentas, Claude consegue descobrir como usá-las.</span><span class="lang-en">You don't need to test the tools, Claude can figure out how to use them.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp1" value="1"><span class="lang-pt">Entre em contato com Claude imediatamente.</span><span class="lang-en">Contact Claude right away.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp1" value="2"><span class="lang-pt">Use o MCP Inspector no seu navegador.</span><span class="lang-en">Use the MCP Inspector in your browser.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp1" value="3"><span class="lang-pt">Teste em produção.</span><span class="lang-en">Test it in production.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="mcp2">
+          <div class="i18n-pair"><p><strong>2.</strong><span class="lang-pt"> Você está criando um sistema de documentos onde os usuários podem digitar @nome_do_documento para referenciar arquivos. Qual recurso do MCP é o mais adequado para expor o conteúdo do documento?</span></p><p><strong>2.</strong><span class="lang-en"> You're building a document system where users can type @document_name to reference files. Which MCP primitive is the best fit for exposing the document's content?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp2" value="0"><span class="lang-pt">Ferramentas</span><span class="lang-en">Tools</span></label>
+            <label class="mc-option"><input type="radio" name="mcp2" value="1"><span class="lang-pt">Clientes</span><span class="lang-en">Clients</span></label>
+            <label class="mc-option"><input type="radio" name="mcp2" value="2"><span class="lang-pt">Instruções</span><span class="lang-en">Prompts</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp2" value="3"><span class="lang-pt">Recursos</span><span class="lang-en">Resources</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="mcp3">
+          <div class="i18n-pair"><p><strong>3.</strong><span class="lang-pt"> Seu servidor e cliente MCP precisam se comunicar. Qual é a forma mais comum de conexão durante o desenvolvimento?</span></p><p><strong>3.</strong><span class="lang-en"> Your MCP server and client need to communicate. What's the most common connection method during development?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp3" value="0"><span class="lang-pt">Por meio de um banco de dados</span><span class="lang-en">Through a database</span></label>
+            <label class="mc-option"><input type="radio" name="mcp3" value="1"><span class="lang-pt">Pela internet</span><span class="lang-en">Over the internet</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp3" value="2"><span class="lang-pt">Por meio de entrada/saída padrão (stdio) na mesma máquina.</span><span class="lang-en">Through standard input/output (stdio) on the same machine.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp3" value="3"><span class="lang-pt">Usando o e-mail</span><span class="lang-en">Using email</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="mcp4">
+          <div class="i18n-pair"><p><strong>4.</strong><span class="lang-pt"> Você está criando um chatbot que precisa acessar dados do GitHub. Qual é a principal vantagem de usar o MCP em vez de desenvolver sua própria integração com o GitHub?</span></p><p><strong>4.</strong><span class="lang-en"> You're building a chatbot that needs to access GitHub data. What's the main advantage of using MCP instead of building your own GitHub integration?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp4" value="0"><span class="lang-pt">O MCP requer menos memória.</span><span class="lang-en">MCP requires less memory.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp4" value="1"><span class="lang-pt">O MCP cuida das definições e da execução das ferramentas para você.</span><span class="lang-en">MCP handles the tool definitions and execution for you.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp4" value="2"><span class="lang-pt">O MCP só funciona com o GitHub.</span><span class="lang-en">MCP only works with GitHub.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp4" value="3"><span class="lang-pt">O MCP faz com que seu chatbot funcione mais rápido.</span><span class="lang-en">MCP makes your chatbot run faster.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="mcp5">
+          <div class="i18n-pair"><p><strong>5.</strong><span class="lang-pt"> Você deseja criar uma ferramenta para o seu servidor MCP que leia o conteúdo de documentos. Usando o SDK do Python, qual é a maneira mais fácil de definir essa ferramenta?</span></p><p><strong>5.</strong><span class="lang-en"> You want to create a tool for your MCP server that reads document contents. Using the Python SDK, what's the easiest way to define that tool?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp5" value="0"><span class="lang-pt">Escreva um esquema JSON complexo manualmente.</span><span class="lang-en">Write a complex JSON schema by hand.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp5" value="1"><span class="lang-pt">Enviar uma solicitação HTTP.</span><span class="lang-en">Send an HTTP request.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp5" value="2"><span class="lang-pt">Use o decorador @mcp.tool em uma função.</span><span class="lang-en">Use the @mcp.tool decorator on a function.</span></label>
+            <label class="mc-option"><input type="radio" name="mcp5" value="3"><span class="lang-pt">Crie um arquivo de configuração separado.</span><span class="lang-en">Create a separate configuration file.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="mcp6">
+          <div class="i18n-pair"><p><strong>6.</strong><span class="lang-pt"> Você deseja fornecer aos usuários instruções de alta qualidade e pré-testadas para formatar documentos. Qual recurso do MCP você deve usar?</span></p><p><strong>6.</strong><span class="lang-en"> You want to give users high-quality, pre-tested instructions for formatting documents. Which MCP primitive should you use?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="mcp6" value="0"><span class="lang-pt">Recursos</span><span class="lang-en">Resources</span></label>
+            <label class="mc-option"><input type="radio" name="mcp6" value="1"><span class="lang-pt">Sessões</span><span class="lang-en">Sessions</span></label>
+            <label class="mc-option"><input type="radio" name="mcp6" value="2"><span class="lang-pt">Ferramentas</span><span class="lang-en">Tools</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="mcp6" value="3"><span class="lang-pt">Instruções</span><span class="lang-en">Prompts</span></label>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="reveal-btn" onclick="gradeQuizIn('lesson-quizMCP', 'quizResultMCP')">Verificar respostas</button>
+      <div class="quiz-result" id="quizResultMCP"></div>
+
+    </section>
+
     <!-- LESSON L67 -->
     <section class="lesson" id="lesson-l67">
       <div class="breadcrumb"><span class="lang-pt">Aplicativos Antrópicos · Aula 01</span><span class="lang-en">Anthropic Apps · Lesson 01</span></div>
@@ -6674,6 +6851,93 @@ AGENTES
       </div>
 
       <button class="mark-btn" id="mark-l77" onclick="toggleDone('l77')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- QUIZ DE REVISÃO - AGENTES E FLUXOS DE TRABALHO -->
+    <section class="lesson" id="lesson-quizAGF">
+      <div class="breadcrumb"><span class="lang-pt">Agentes e Fluxos de Trabalho · Revisão do módulo</span><span class="lang-en">Agents and Workflows · Module review</span></div>
+      <h2><span class="lang-pt">📝 Quiz de Revisão</span><span class="lang-en">📝 Review Quiz</span></h2>
+      <div class="i18n-pair"><div class="tagline lang-pt">7 perguntas cobrindo as Aulas 01 a 07 do módulo Agentes e Fluxos de Trabalho — baseado no quiz oficial da plataforma (inclui o padrão Avaliador-Otimizador, que ainda não tem aula própria neste guia)</div><div class="tagline lang-en">7 questions covering Lessons 01 to 07 of the Agents and Workflows module — based on the platform's official quiz (includes the Evaluator-Optimizer pattern, which doesn't have its own lesson in this guide yet)</div></div>
+
+      <div class="i18n-pair"><div class="quiz-score-banner lang-pt">Responda todas as perguntas e clique em <strong>"Verificar respostas"</strong> no final. As opções corretas ficam marcadas em verde, e a que você escolheu errado (se for o caso) fica em vermelho.</div><div class="quiz-score-banner lang-en">Answer every question and click <strong>"Verificar respostas"</strong> at the end. The correct options are always highlighted in green, and the one you picked incorrectly (if any) is highlighted in red.</div></div>
+
+      <div class="card">
+
+        <div class="mc-question" data-qid="agf1">
+          <div class="i18n-pair"><p><strong>1.</strong><span class="lang-pt"> Você está criando um agente com ferramentas. Qual abordagem dará a Claude a maior flexibilidade para lidar com solicitações inesperadas?</span></p><p><strong>1.</strong><span class="lang-en"> You're building an agent with tools. Which approach gives Claude the most flexibility to handle unexpected requests?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf1" value="0"><span class="lang-pt">Dê a Claude apenas uma ferramenta poderosa.</span><span class="lang-en">Give Claude just one powerful tool.</span></label>
+            <label class="mc-option"><input type="radio" name="agf1" value="1"><span class="lang-pt">Forneça ferramentas muito específicas como "write_python_function" e "debug_code".</span><span class="lang-en">Provide very specific tools like "write_python_function" and "debug_code".</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf1" value="2"><span class="lang-pt">Fornecer ferramentas abstratas como "ler_arquivo", "escrever_arquivo" e "executar_comando".</span><span class="lang-en">Provide abstract tools like "read_file", "write_file" and "run_command".</span></label>
+            <label class="mc-option"><input type="radio" name="agf1" value="3"><span class="lang-pt">Forneça ferramentas que funcionem apenas para cenários planejados.</span><span class="lang-en">Provide tools that only work for planned scenarios.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf2">
+          <div class="i18n-pair"><p><strong>2.</strong><span class="lang-pt"> Você quer que Claude escreva um relatório, verifique se está bom o suficiente e o aprimore, se necessário. Qual padrão você está usando?</span></p><p><strong>2.</strong><span class="lang-en"> You want Claude to write a report, check whether it's good enough, and improve it if needed. Which pattern are you using?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf2" value="0"><span class="lang-pt">Fluxo de trabalho encadeado</span><span class="lang-en">Chained workflow</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf2" value="1"><span class="lang-pt">Padrão Avaliador-Otimizador</span><span class="lang-en">Evaluator-Optimizer pattern</span></label>
+            <label class="mc-option"><input type="radio" name="agf2" value="2"><span class="lang-pt">Fluxo de trabalho de paralelização</span><span class="lang-en">Parallelization workflow</span></label>
+            <label class="mc-option"><input type="radio" name="agf2" value="3"><span class="lang-pt">Fluxo de trabalho de roteamento</span><span class="lang-en">Routing workflow</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf3">
+          <div class="i18n-pair"><p><strong>3.</strong><span class="lang-pt"> Seu aplicativo gera diferentes tipos de conteúdo para redes sociais. Tópicos de programação precisam de roteiros educativos, enquanto tópicos esportivos precisam de conteúdo voltado para entretenimento. Qual padrão você deve usar?</span></p><p><strong>3.</strong><span class="lang-en"> Your app generates different types of social media content. Programming topics need educational scripts, while sports topics need entertainment-oriented content. Which pattern should you use?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf3" value="0"><span class="lang-pt">Encaminhar solicitações para fluxos de processamento especializados</span><span class="lang-en">Route requests to specialized processing flows</span></label>
+            <label class="mc-option"><input type="radio" name="agf3" value="1"><span class="lang-pt">Use a mesma instrução para tudo.</span><span class="lang-en">Use the same prompt for everything.</span></label>
+            <label class="mc-option"><input type="radio" name="agf3" value="2"><span class="lang-pt">Peça aos usuários que escrevam seu próprio conteúdo.</span><span class="lang-en">Ask users to write their own content.</span></label>
+            <label class="mc-option"><input type="radio" name="agf3" value="3"><span class="lang-pt">Sempre utilize a abordagem do entretenimento.</span><span class="lang-en">Always use the entertainment approach.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf4">
+          <div class="i18n-pair"><p><strong>4.</strong><span class="lang-pt"> Claude continua ignorando algumas das suas regras quando você fornece um prompt longo com muitos requisitos. Qual abordagem de fluxo de trabalho ajudaria?</span></p><p><strong>4.</strong><span class="lang-en"> Claude keeps ignoring some of your rules when you give it one long prompt with many requirements. Which workflow approach would help?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf4" value="0"><span class="lang-pt">Amplie ainda mais o enunciado com mais regras.</span><span class="lang-en">Expand the prompt even further with more rules.</span></label>
+            <label class="mc-option"><input type="radio" name="agf4" value="1"><span class="lang-pt">Execute tudo em paralelo.</span><span class="lang-en">Run everything in parallel.</span></label>
+            <label class="mc-option"><input type="radio" name="agf4" value="2"><span class="lang-pt">Use um fluxo de trabalho de roteamento para categorizar primeiro.</span><span class="lang-en">Use a routing workflow to categorize first.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf4" value="3"><span class="lang-pt">Divida a tarefa em etapas sequenciais focadas.</span><span class="lang-en">Break the task into focused, sequential steps.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf5">
+          <div class="i18n-pair"><p><strong>5.</strong><span class="lang-pt"> Você precisa que Claude recomende o melhor material para uma peça, considerando opções de metal, plástico, cerâmica e madeira. Cada material tem critérios diferentes. Qual a melhor abordagem?</span></p><p><strong>5.</strong><span class="lang-en"> You need Claude to recommend the best material for a part, considering metal, plastic, ceramic and wood options. Each material has different criteria. What's the best approach?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf5" value="0"><span class="lang-pt">Encadeie as avaliações uma após a outra.</span><span class="lang-en">Chain the evaluations one after another.</span></label>
+            <label class="mc-option"><input type="radio" name="agf5" value="1"><span class="lang-pt">Peça a Claude para escolher aleatoriamente.</span><span class="lang-en">Ask Claude to choose randomly.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf5" value="2"><span class="lang-pt">Envie solicitações separadas para cada tipo de material em paralelo.</span><span class="lang-en">Send separate requests for each material type in parallel.</span></label>
+            <label class="mc-option"><input type="radio" name="agf5" value="3"><span class="lang-pt">Inclua todos os critérios em uma única instrução abrangente.</span><span class="lang-en">Include all the criteria in one single, all-encompassing prompt.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf6">
+          <div class="i18n-pair"><p><strong>6.</strong><span class="lang-pt"> Você precisa escolher entre um fluxo de trabalho e um agente para seu aplicativo. Confiabilidade e resultados previsíveis são os mais importantes para você. Qual escolher?</span></p><p><strong>6.</strong><span class="lang-en"> You need to choose between a workflow and an agent for your app. Reliability and predictable results matter most to you. Which should you pick?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf6" value="0"><span class="lang-pt">Utilize sempre um agente para obter a máxima flexibilidade.</span><span class="lang-en">Always use an agent to get maximum flexibility.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf6" value="1"><span class="lang-pt">Utilize um fluxo de trabalho, pois ele é mais confiável e testável.</span><span class="lang-en">Use a workflow, since it's more reliable and testable.</span></label>
+            <label class="mc-option"><input type="radio" name="agf6" value="2"><span class="lang-pt">Combine ambas as abordagens igualmente.</span><span class="lang-en">Combine both approaches equally.</span></label>
+            <label class="mc-option"><input type="radio" name="agf6" value="3"><span class="lang-pt">Use o que for mais fácil de programar.</span><span class="lang-en">Use whichever is easier to code.</span></label>
+          </div>
+        </div>
+
+        <div class="mc-question" data-qid="agf7">
+          <div class="i18n-pair"><p><strong>7.</strong><span class="lang-pt"> Você está desenvolvendo um aplicativo onde os usuários enviam fotos de peças danificadas de carros e sempre recebem estimativas de custos de reparo. Você sabe exatamente quais etapas são necessárias em cada caso. O que você deve usar?</span></p><p><strong>7.</strong><span class="lang-en"> You're building an app where users submit photos of damaged car parts and always receive repair cost estimates. You know exactly which steps are needed in every case. What should you use?</span></p></div>
+          <div class="mc-options">
+            <label class="mc-option"><input type="radio" name="agf7" value="0"><span class="lang-pt">Vários agentes trabalhando juntos</span><span class="lang-en">Several agents working together</span></label>
+            <label class="mc-option"><input type="radio" name="agf7" value="1"><span class="lang-pt">Um único prompt complexo</span><span class="lang-en">One single complex prompt</span></label>
+            <label class="mc-option"><input type="radio" name="agf7" value="2"><span class="lang-pt">Um agente com muitas ferramentas especializadas.</span><span class="lang-en">An agent with many specialized tools.</span></label>
+            <label class="mc-option" data-correct="true"><input type="radio" name="agf7" value="3"><span class="lang-pt">Um fluxo de trabalho com etapas predeterminadas</span><span class="lang-en">A workflow with predetermined steps</span></label>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="reveal-btn" onclick="gradeQuizIn('lesson-quizAGF', 'quizResultAGF')">Verificar respostas</button>
+      <div class="quiz-result" id="quizResultAGF"></div>
+
     </section>
 
     <div class="footer-note">Este guia é atualizado conforme novas aulas são estudadas. Peça para o Claude adicionar a próxima aula quando estiver pronto.</div>
