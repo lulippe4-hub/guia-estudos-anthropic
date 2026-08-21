@@ -1016,6 +1016,92 @@
       </div>
       <div class="coming-soon">+ novas aulas aparecem aqui conforme avançamos</div>
     </div>
+
+    <div class="module-group">
+      <div class="module-title">Introdução ao Protocolo de Contexto do Modelo · Introdução</div>
+      <div class="nav-item" data-target="l78" onclick="showLesson('l78')">
+        <span class="nav-check" id="check-l78"></span>
+        <span class="nav-label">Bem-vindo(a) ao curso</span>
+        <span class="nav-num">01</span>
+      </div>
+      <div class="nav-item" data-target="l79" onclick="showLesson('l79')">
+        <span class="nav-check" id="check-l79"></span>
+        <span class="nav-label">Apresentando o MCP</span>
+        <span class="nav-num">02</span>
+      </div>
+      <div class="nav-item" data-target="l80" onclick="showLesson('l80')">
+        <span class="nav-check" id="check-l80"></span>
+        <span class="nav-label">Clientes MCP</span>
+        <span class="nav-num">03</span>
+      </div>
+    </div>
+
+    <div class="module-group">
+      <div class="module-title">Introdução ao Protocolo de Contexto do Modelo · Experiência Prática</div>
+      <div class="nav-item" data-target="l81" onclick="showLesson('l81')">
+        <span class="nav-check" id="check-l81"></span>
+        <span class="nav-label">Configuração do projeto</span>
+        <span class="nav-num">01</span>
+      </div>
+      <div class="nav-item" data-target="l82" onclick="showLesson('l82')">
+        <span class="nav-check" id="check-l82"></span>
+        <span class="nav-label">Definindo ferramentas com MCP</span>
+        <span class="nav-num">02</span>
+      </div>
+      <div class="nav-item" data-target="l83" onclick="showLesson('l83')">
+        <span class="nav-check" id="check-l83"></span>
+        <span class="nav-label">O inspetor de servidores</span>
+        <span class="nav-num">03</span>
+      </div>
+      <div class="nav-item" data-target="l84" onclick="showLesson('l84')">
+        <span class="nav-check" id="check-l84"></span>
+        <span class="nav-label">Pesquisa de satisfação 📋</span>
+        <span class="nav-num">04</span>
+      </div>
+    </div>
+
+    <div class="module-group">
+      <div class="module-title">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP</div>
+      <div class="nav-item" data-target="l85" onclick="showLesson('l85')">
+        <span class="nav-check" id="check-l85"></span>
+        <span class="nav-label">Implementando um cliente 🛠</span>
+        <span class="nav-num">01</span>
+      </div>
+      <div class="nav-item" data-target="l86" onclick="showLesson('l86')">
+        <span class="nav-check" id="check-l86"></span>
+        <span class="nav-label">Definindo recursos</span>
+        <span class="nav-num">02</span>
+      </div>
+      <div class="nav-item" data-target="l87" onclick="showLesson('l87')">
+        <span class="nav-check" id="check-l87"></span>
+        <span class="nav-label">Acesso a recursos</span>
+        <span class="nav-num">03</span>
+      </div>
+      <div class="nav-item" data-target="l88" onclick="showLesson('l88')">
+        <span class="nav-check" id="check-l88"></span>
+        <span class="nav-label">Definindo instruções (Prompts)</span>
+        <span class="nav-num">04</span>
+      </div>
+      <div class="nav-item" data-target="l89" onclick="showLesson('l89')">
+        <span class="nav-check" id="check-l89"></span>
+        <span class="nav-label">Instruções no cliente</span>
+        <span class="nav-num">05</span>
+      </div>
+    </div>
+
+    <div class="module-group">
+      <div class="module-title">Introdução ao Protocolo de Contexto do Modelo · Avaliação e Conclusão</div>
+      <div class="nav-item" data-target="l90" onclick="showLesson('l90')">
+        <span class="nav-check" id="check-l90"></span>
+        <span class="nav-label">Avaliação final sobre MCP 📋</span>
+        <span class="nav-num">01</span>
+      </div>
+      <div class="nav-item" data-target="l91" onclick="showLesson('l91')">
+        <span class="nav-check" id="check-l91"></span>
+        <span class="nav-label">Revisão MCP</span>
+        <span class="nav-num">02</span>
+      </div>
+    </div>
   </nav>
 
   <main class="main">
@@ -6940,6 +7026,692 @@ AGENTES
 
     </section>
 
+    <!-- ================================================================= -->
+    <!-- NOVO MÓDULO: INTRODUÇÃO AO PROTOCOLO DE CONTEXTO DO MODELO         -->
+    <!-- Curso complementar/distinto do módulo "Protocolo de Contexto do   -->
+    <!-- Modelo (MCP)" já existente — mesmo protocolo, curso diferente,    -->
+    <!-- com mais profundidade técnica de implementação (SDK, código).     -->
+    <!-- ================================================================= -->
+
+    <!-- LESSON L78 -->
+    <section class="lesson" id="lesson-l78">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Introdução · Aula 01</span><span class="lang-en">Intro to Model Context Protocol · Introduction · Lesson 01</span></div>
+      <h2><span class="lang-pt">Bem-vindo(a) ao curso</span><span class="lang-en">Welcome to the Course</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Welcome to the Course</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">O vídeo de abertura mapeia o que este curso vai cobrir — mais tempo de código e implementação do que o módulo MCP anterior</div><div class="tagline lang-en">The opening video maps out what this course will cover — with more hands-on implementation time than the earlier MCP module</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">Os objetivos do curso ("Course goals")</span><span class="lang-en">The course goals</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O vídeo lista cinco frentes: <strong>visão geral do MCP</strong> (entender quais problemas ele resolve), <strong>Clientes e Servidores MCP</strong> (servidores hospedam recursos, ferramentas e mais; clientes usam servidores), <strong>Ferramentas</strong> (tools são implementadas no servidor e estendem as capacidades do LLM), <strong>Recursos</strong> (servidores podem entregar qualquer tipo de documento/informação aos clientes) e <strong>Prompts</strong> — esse último tópico é só citado aqui, e aprofundado mais adiante no curso.</p><p class="lang-en">The video lists five fronts: an <strong>MCP overview</strong> (understanding which problems it solves), <strong>MCP Clients and Servers</strong> (servers host resources, tools and more; clients use servers), <strong>Tools</strong> (tools are implemented on the server and extend the LLM's capabilities), <strong>Resources</strong> (servers can deliver any kind of document/information to clients) and <strong>Prompts</strong> — this last topic is just named here, and covered in depth later in the course.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">🔗</span><span class="lang-pt">Links para começar</span><span class="lang-en">Links to get started</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">A página de abertura traz dois links de referência: a instalação do <strong>UV</strong> (gerenciador de pacotes/ambientes Python usado em todo o curso — <code>docs.astral.sh/uv</code>) e a <strong>documentação oficial do MCP</strong> (<code>modelcontextprotocol.io/introduction</code>), que vale manter à mão como referência viva do protocolo.</p><p class="lang-en">The opening page has two reference links: installing <strong>UV</strong> (the Python package/environment manager used throughout the course — <code>docs.astral.sh/uv</code>) and the <strong>official MCP documentation</strong> (<code>modelcontextprotocol.io/introduction</code>), worth keeping handy as a living reference for the protocol.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o índice antes do manual)</span><span class="lang-en">Analogy (the table of contents before the manual)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É como abrir o índice de um manual técnico antes de ler o conteúdo: você não aprende nada de novo sobre a ferramenta em si, mas sabe exatamente onde cada peça (clientes, servidores, ferramentas, recursos, prompts) vai se encaixar nas próximas aulas.</p><p class="lang-en">It's like opening a technical manual's table of contents before reading the content: you don't learn anything new about the tool itself, but you know exactly where each piece (clients, servers, tools, resources, prompts) will fit in the coming lessons.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Este curso é o complemento prático do módulo MCP já estudado: onde aquele módulo explica o "porquê" e o "quando" de cada peça do protocolo, este aqui foca no "como" — código real de servidor e cliente. Vale concluí-lo antes de propor qualquer servidor MCP interno na Faiston, já que aqui aparecem os detalhes de implementação (SDK, decorators, tratamento de erro) que fazem a diferença entre um protótipo e algo que roda de verdade.</p><p class="lang-en">This course is the hands-on companion to the MCP module already studied: where that module explains the "why" and "when" of each protocol piece, this one focuses on the "how" — real server and client code. Worth finishing before proposing any internal MCP server at Faiston, since it covers the implementation details (SDK, decorators, error handling) that separate a prototype from something that actually runs.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Segundo o vídeo de abertura, qual é a divisão básica de responsabilidade entre servidores e clientes MCP?</p><p class="quiz-question lang-en">According to the opening video, what's the basic division of responsibility between MCP servers and clients?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a78')">Ver resposta</button>
+        <div class="answer" id="a78"><span class="lang-pt"><strong>Servidores hospedam</strong> recursos, ferramentas e outras capacidades; <strong>clientes usam</strong> esses servidores para dar acesso a essas capacidades a uma aplicação (no nosso caso, o Claude). É a mesma divisão de papéis que aparece em todo o resto do curso.</span><span class="lang-en"><strong>Servers host</strong> resources, tools and other capabilities; <strong>clients use</strong> those servers to give an application (in our case, Claude) access to those capabilities. It's the same division of roles that shows up throughout the rest of the course.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l78" onclick="toggleDone('l78')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L79 -->
+    <section class="lesson" id="lesson-l79">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Introdução · Aula 02</span><span class="lang-en">Intro to Model Context Protocol · Introduction · Lesson 02</span></div>
+      <h2><span class="lang-pt">Apresentando o MCP</span><span class="lang-en">Introducing MCP</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Introducing MCP</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Uma camada de comunicação que evita reinventar a integração de ferramentas a cada novo serviço</div><div class="tagline lang-en">A communication layer that avoids reinventing tool integration for every new service</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O que o MCP resolve</span><span class="lang-en">What MCP solves</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">MCP é definido como uma <strong>camada de comunicação</strong> que dá ao Claude contexto e ferramentas sem exigir código de integração manual. A ideia central é <strong>transferir a responsabilidade</strong> de definir e executar ferramentas do seu próprio servidor para servidores MCP especializados, mantidos por quem conhece melhor aquele serviço.</p><p class="lang-en">MCP is defined as a <strong>communication layer</strong> that gives Claude context and tools without requiring manual integration code. The core idea is to <strong>shift the responsibility</strong> of defining and executing tools away from your own server, onto specialized MCP servers maintained by whoever knows that service best.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">O exemplo do GitHub</span><span class="lang-en">The GitHub example</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Sem MCP, seria preciso criar e manter manualmente dezenas de esquemas de ferramentas para cobrir toda a API do GitHub. Com um <strong>servidor MCP do GitHub</strong>, essa complexidade já vem pronta e padronizada — basta usar uma ferramenta como <code>get_repos()</code> em vez de desenhar o esquema você mesmo.</p><p class="lang-en">Without MCP, you'd have to manually build and maintain dozens of tool schemas to cover the whole GitHub API. With a <strong>GitHub MCP server</strong>, that complexity already comes ready-made and standardized — you just use a tool like <code>get_repos()</code> instead of designing the schema yourself.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">⚠</span><span class="lang-pt">Dúvidas comuns esclarecidas</span><span class="lang-en">Common questions answered</span></h3>
+        <div class="i18n-pair"><p class="lang-pt"><strong>Quem pode criar um servidor MCP?</strong> Qualquer pessoa — inclusive os próprios provedores do serviço (ex.: a AWS mantendo o servidor MCP da AWS). <strong>MCP é a mesma coisa que "tool use"?</strong> Não: <strong>MCP fornece as ferramentas já implementadas</strong> (o servidor faz o trabalho pesado), enquanto <strong>tool use é o mecanismo</strong> pelo qual o Claude decide invocar essas ferramentas — os dois trabalham juntos, mas resolvem problemas diferentes.</p><p class="lang-en"><strong>Who can build an MCP server?</strong> Anyone — including the service's own provider (e.g. AWS maintaining the AWS MCP server). <strong>Is MCP the same thing as "tool use"?</strong> No: <strong>MCP provides the already-implemented tools</strong> (the server does the heavy lifting), while <strong>tool use is the mechanism</strong> by which Claude decides to invoke those tools — the two work together, but solve different problems.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o eletricista terceirizado)</span><span class="lang-en">Analogy (the outsourced electrician)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É a diferença entre aprender a fazer toda a instalação elétrica de um prédio novo do zero, ou contratar um eletricista especializado que já sabe exatamente como fazer aquilo com segurança. O MCP é esse "eletricista especializado" para cada serviço externo que o Claude precisa acessar.</p><p class="lang-en">It's the difference between learning to do a whole new building's electrical wiring from scratch, or hiring a specialized electrician who already knows exactly how to do it safely. MCP is that "specialized electrician" for every external service Claude needs to access.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Antes de qualquer time da Faiston sair escrevendo esquemas de ferramenta do zero para um sistema já conhecido (ex.: um ERP, um sistema de tickets), vale primeiro checar se já existe um servidor MCP mantido pelo próprio fornecedor ou pela comunidade — economiza tempo de desenvolvimento e reduz a superfície de manutenção interna.</p><p class="lang-en">Before any Faiston team goes off writing tool schemas from scratch for a well-known system (an ERP, a ticketing system), it's worth first checking whether an MCP server already exists, maintained by the vendor itself or the community — it saves development time and reduces the internal maintenance surface.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que "MCP" e "tool use" não são a mesma coisa, mesmo trabalhando juntos?</p><p class="quiz-question lang-en">Why aren't "MCP" and "tool use" the same thing, even though they work together?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a79')">Ver resposta</button>
+        <div class="answer" id="a79"><span class="lang-pt">Porque resolvem problemas diferentes: <strong>tool use</strong> é o mecanismo genérico pelo qual o Claude decide chamar uma ferramenta e recebe o resultado — existe com ou sem MCP. <strong>MCP</strong> é quem fornece essas ferramentas já implementadas e padronizadas, poupando você de escrever e manter o esquema e a execução de cada uma manualmente.</span><span class="lang-en">Because they solve different problems: <strong>tool use</strong> is the generic mechanism by which Claude decides to call a tool and gets the result back — it exists with or without MCP. <strong>MCP</strong> is what provides those tools already implemented and standardized, saving you from writing and maintaining each one's schema and execution by hand.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l79" onclick="toggleDone('l79')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L80 -->
+    <section class="lesson" id="lesson-l80">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Introdução · Aula 03</span><span class="lang-en">Intro to Model Context Protocol · Introduction · Lesson 03</span></div>
+      <h2><span class="lang-pt">Clientes MCP</span><span class="lang-en">MCP Clients</span></h2>
+      <div class="title-en"><span class="flag">EN</span>MCP Clients</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">A ponte de comunicação que cuida da troca de mensagens e dos detalhes do protocolo</div><div class="tagline lang-en">The communication bridge that handles message exchange and protocol details</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O papel do cliente MCP</span><span class="lang-en">The role of the MCP client</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O cliente MCP é a ponte de comunicação entre seu próprio servidor/aplicação e os servidores MCP externos, cuidando da troca de mensagens e dos detalhes de protocolo — sua aplicação não precisa "falar" o protocolo MCP diretamente.</p><p class="lang-en">The MCP client is the communication bridge between your own server/application and the external MCP servers, handling message exchange and protocol details — your application doesn't need to "speak" the MCP protocol directly.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">"Transport agnostic"</span><span class="lang-en">"Transport agnostic"</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Cliente e servidor podem rodar na <strong>mesma máquina via stdio</strong> (o transporte mais comum, usado no restante do curso) ou se conectar por outros meios, como <strong>HTTP ou WebSockets</strong>, quando servidor e cliente estão em máquinas diferentes.</p><p class="lang-en">Client and server can run on the <strong>same machine via stdio</strong> (the most common transport, used throughout the rest of the course) or connect through other means, like <strong>HTTP or WebSockets</strong>, when server and client live on different machines.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Tipos de mensagem principais</span><span class="lang-en">Main message types</span></h3>
+        <pre class="codeblock"><code>ListToolsRequest  -> "quais ferramentas existem nesse servidor?"
+ListToolsResult   -> lista de ferramentas disponiveis
+
+CallToolRequest   -> "execute a ferramenta X com esses parametros"
+CallToolResult    -> resultado da execucao da ferramenta</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">🔁</span><span class="lang-pt">Fluxo completo de exemplo</span><span class="lang-en">Full example flow</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Usuário pergunta "quais repositórios eu tenho?":</p><p class="lang-en">User asks "which repositories do I have?":</p></div>
+        <pre class="codeblock"><code>1. app -> cliente MCP: pede a lista de ferramentas
+2. servidor MCP -> cliente: envia as ferramentas disponiveis
+3. app envia (pergunta + ferramentas) para o Claude
+4. Claude decide usar uma ferramenta (ex: get_repos)
+5. cliente MCP -> servidor MCP: chama a ferramenta
+6. servidor MCP -> API do GitHub: executa a chamada real
+7. resultado sobe pela mesma cadeia até o Claude
+8. Claude formula a resposta final ao usuario</code></pre>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o intérprete de conferência)</span><span class="lang-en">Analogy (the conference interpreter)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O cliente MCP é como o intérprete numa reunião internacional: cada lado (sua aplicação e o servidor MCP) continua "falando sua língua", e é o intérprete quem cuida da tradução e do protocolo de quem fala quando — ninguém dos dois lados precisa aprender o idioma do outro.</p><p class="lang-en">The MCP client is like the interpreter in an international meeting: each side (your application and the MCP server) keeps "speaking its own language", and the interpreter handles the translation and the protocol of who speaks when — neither side needs to learn the other's language.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Ao decidir onde hospedar um futuro servidor MCP interno (ex.: junto ao TiFlux), o transporte stdio (mesma máquina) é o ponto de partida mais simples para prototipar; HTTP só entraria em cena se o servidor precisasse ser acessado por múltiplas aplicações ou times, rodando em máquinas separadas.</p><p class="lang-en">When deciding where to host a future internal MCP server (e.g. alongside TiFlux), the stdio transport (same machine) is the simplest starting point for prototyping; HTTP would only come into play if the server needed to be reachable by multiple applications or teams, running on separate machines.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">No fluxo de exemplo do GitHub, em que ponto exato o Claude "decide" usar uma ferramenta — antes ou depois do cliente MCP pedir a lista de ferramentas ao servidor?</p><p class="quiz-question lang-en">In the GitHub example flow, at what exact point does Claude "decide" to use a tool — before or after the MCP client asks the server for the tool list?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a80')">Ver resposta</button>
+        <div class="answer" id="a80"><span class="lang-pt"><strong>Depois.</strong> A ordem é: o cliente MCP primeiro pede a lista de ferramentas ao servidor (<code>ListToolsRequest</code>); só depois de receber essa lista é que a aplicação a envia junto com a pergunta do usuário para o Claude, que então decide se e qual ferramenta chamar.</span><span class="lang-en"><strong>After.</strong> The order is: the MCP client first asks the server for the tool list (<code>ListToolsRequest</code>); only after receiving that list does the application send it along with the user's question to Claude, who then decides whether — and which — tool to call.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l80" onclick="toggleDone('l80')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L81 -->
+    <section class="lesson" id="lesson-l81">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Experiência Prática · Aula 01</span><span class="lang-en">Intro to Model Context Protocol · Hands-on Practice · Lesson 01</span></div>
+      <h2><span class="lang-pt">Configuração do projeto</span><span class="lang-en">Project Setup</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Project Setup</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">O projeto prático do curso: um chatbot de linha de comando que conversa com seus documentos</div><div class="tagline lang-en">The course's hands-on project: a command-line chatbot that talks to your documents</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O projeto</span><span class="lang-en">The project</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O restante do curso constrói, passo a passo, um <strong>chatbot via CLI</strong> que permite conversar com um conjunto de documentos — servindo de fio condutor prático para aplicar ferramentas, recursos e prompts do MCP num cenário só.</p><p class="lang-en">The rest of the course builds, step by step, a <strong>CLI chatbot</strong> that lets you converse with a set of documents — serving as the hands-on thread that ties together MCP tools, resources and prompts in a single scenario.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">Requisitos do projeto</span><span class="lang-en">Project requirements</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Quatro capacidades a construir: <strong>(1)</strong> o Claude deve conseguir <strong>ler</strong> um documento; <strong>(2)</strong> o Claude deve conseguir <strong>editar</strong> um documento; <strong>(3)</strong> o usuário pode <strong>"mencionar"</strong> um documento digitando <code>@nome_do_doc</code> (o conteúdo é incluído automaticamente como contexto); <strong>(4)</strong> o usuário pode executar um <strong>"comando"</strong> digitando <code>/nome_do_comando</code>.</p><p class="lang-en">Four capabilities to build: <strong>(1)</strong> Claude must be able to <strong>read</strong> a document; <strong>(2)</strong> Claude must be able to <strong>edit</strong> a document; <strong>(3)</strong> the user can <strong>"mention"</strong> a document by typing <code>@doc_name</code> (its content is automatically included as context); <strong>(4)</strong> the user can run a <strong>"command"</strong> by typing <code>/command_name</code>.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">📦</span><span class="lang-pt">Arquivos do projeto</span><span class="lang-en">Project files</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">A aula disponibiliza dois arquivos: <code>cli_project.zip</code> (o projeto inicial, para acompanhar as próximas aulas construindo do zero) e <code>cli_project_COMPLETE.zip</code> (o projeto já finalizado, para consulta caso algo trave no caminho).</p><p class="lang-en">The lesson provides two files: <code>cli_project.zip</code> (the starter project, to follow along building from scratch in the coming lessons) and <code>cli_project_COMPLETE.zip</code> (the already-finished project, for reference if something gets stuck along the way).</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o projeto-piloto antes do sistema completo)</span><span class="lang-en">Analogy (the pilot project before the full system)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Esses quatro requisitos são, na prática, uma versão em miniatura de qualquer sistema real de "converse com seus dados": ler, editar, referenciar por atalho e disparar ações padronizadas. Dominar essa miniatura é o que permite escalar depois para um catálogo inteiro de documentos ou sistemas.</p><p class="lang-en">These four requirements are, in practice, a miniature version of any real "chat with your data" system: read, edit, reference by shortcut, and trigger standardized actions. Mastering this miniature is what lets you later scale up to a whole catalog of documents or systems.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Esse exato desenho de projeto (ler, editar, @mencionar, /comando) mapeia bem para uma futura base de conhecimento interna — por exemplo, procedimentos de Qualidade ou da Rede Credenciada — onde um analista poderia digitar <code>@procedimento-x</code> para trazer o documento certo para a conversa, ou <code>/gerar-relatorio</code> para disparar um fluxo padronizado.</p><p class="lang-en">This exact project design (read, edit, @mention, /command) maps well onto a future internal knowledge base — for example, Quality or accredited-network procedures — where an analyst could type <code>@procedure-x</code> to bring the right document into the conversation, or <code>/generate-report</code> to trigger a standardized flow.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Qual a diferença de comportamento entre "mencionar" um documento com <code>@</code> e executar um "comando" com <code>/</code>?</p><p class="quiz-question lang-en">What's the behavioral difference between "mentioning" a document with <code>@</code> and running a "command" with <code>/</code>?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a81')">Ver resposta</button>
+        <div class="answer" id="a81"><span class="lang-pt"><code>@</code> injeta <strong>conteúdo</strong> (o texto de um documento) diretamente no contexto da conversa. <code>/</code> dispara uma <strong>ação/fluxo</strong> nomeado (um comando) que o servidor sabe executar. Um traz dado; o outro dispara comportamento — as próximas aulas mostram que isso corresponde, respectivamente, a Recursos e a Prompts do MCP.</span><span class="lang-en"><code>@</code> injects <strong>content</strong> (a document's text) directly into the conversation's context. <code>/</code> triggers a named <strong>action/flow</strong> (a command) that the server knows how to run. One brings data; the other triggers behavior — later lessons show these map, respectively, to MCP Resources and Prompts.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l81" onclick="toggleDone('l81')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L82 -->
+    <section class="lesson" id="lesson-l82">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Experiência Prática · Aula 02</span><span class="lang-en">Intro to Model Context Protocol · Hands-on Practice · Lesson 02</span></div>
+      <h2><span class="lang-pt">Definindo ferramentas com MCP</span><span class="lang-en">Defining Tools with MCP</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Defining Tools with MCP</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">O SDK oficial do Python poupa você de escrever JSON schema à mão</div><div class="tagline lang-en">The official Python SDK saves you from writing JSON schema by hand</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">FastMCP: o SDK oficial</span><span class="lang-en">FastMCP: the official SDK</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O SDK Python oficial do MCP expõe uma classe <code>FastMCP</code> que permite criar um servidor completo sem escrever esquema JSON manualmente — ferramentas são definidas como funções Python normais, decoradas com <code>@mcp.tool</code>.</p><p class="lang-en">The official Python MCP SDK exposes a <code>FastMCP</code> class that lets you build a full server without writing JSON schema by hand — tools are defined as regular Python functions, decorated with <code>@mcp.tool</code>.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">O servidor de exemplo</span><span class="lang-en">The example server</span></h3>
+        <pre class="codeblock"><code>mcp = FastMCP("DocumentMCP", log_level="ERROR")
+
+<span class="comment"># documentos guardados em memoria, num dicionario simples</span>
+docs = {
+    "deposition.md": "...",
+    "report.pdf": "...",
+    "financials.docx": "...",
+    "outlook.pdf": "...",
+    "plan.md": "...",
+    "spec.txt": "...",
+}</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">As duas ferramentas</span><span class="lang-en">The two tools</span></h3>
+        <pre class="codeblock"><code>@mcp.tool()
+def read_doc_contents(doc_id: str = Field(description="Id do documento")):
+    if doc_id not in docs:
+        raise ValueError(f"Documento {doc_id} nao encontrado")
+    return docs[doc_id]
+
+@mcp.tool()
+def edit_document(doc_id: str, old_str: str, new_str: str):
+    if doc_id not in docs:
+        raise ValueError(f"Documento {doc_id} nao encontrado")
+    docs[doc_id] = docs[doc_id].replace(old_str, new_str)</code></pre>
+        <div class="i18n-pair"><p class="lang-pt"><code>read_doc_contents</code> lê o conteúdo de um documento pelo <code>doc_id</code>, usando <code>Field</code> do Pydantic para descrever o parâmetro (essa descrição é o que ajuda o Claude a entender o que preencher ali). <code>edit_document</code> faz um find-and-replace simples no conteúdo, recebendo <code>doc_id</code>, <code>old_str</code> e <code>new_str</code>. As duas levantam <code>ValueError</code> quando o <code>doc_id</code> não existe.</p><p class="lang-en"><code>read_doc_contents</code> reads a document's content by its <code>doc_id</code>, using Pydantic's <code>Field</code> to describe the parameter (that description is what helps Claude understand what to fill in there). <code>edit_document</code> does a simple find-and-replace on the content, taking <code>doc_id</code>, <code>old_str</code> and <code>new_str</code>. Both raise a <code>ValueError</code> when the <code>doc_id</code> doesn't exist.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">⚙</span><span class="lang-pt">Vantagens do SDK</span><span class="lang-en">Advantages of the SDK</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Cinco ganhos práticos: não é preciso escrever schema JSON à mão; <strong>type hints geram validação automática</strong>; descrições de parâmetro (via <code>Field</code>) ajudam o Claude a entender o uso da ferramenta; <strong>tratamento de erro integrado</strong> via exceções Python comuns; e o <strong>registro da ferramenta é automático</strong>, feito pelo próprio decorator.</p><p class="lang-en">Five practical wins: no need to write JSON schema by hand; <strong>type hints generate automatic validation</strong>; parameter descriptions (via <code>Field</code>) help Claude understand how to use the tool; <strong>built-in error handling</strong> via regular Python exceptions; and <strong>tool registration is automatic</strong>, handled by the decorator itself.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o formulário que se preenche sozinho)</span><span class="lang-en">Analogy (the form that fills itself in)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Escrever o schema JSON manualmente é como desenhar um formulário de papel campo por campo. Usar type hints e <code>Field</code> é como usar um formulário digital que já sabe validar tipo de dado e mostrar a instrução certa em cada campo — o "desenho" nasce do próprio código da função.</p><p class="lang-en">Writing the JSON schema by hand is like drawing a paper form field by field. Using type hints and <code>Field</code> is like using a digital form that already knows how to validate the data type and show the right instruction on each field — the "drawing" is born from the function's own code.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Para quem está migrando de scripts Python soltos para ferramentas de IA reais, o FastMCP é um ponto de entrada mais simples que escrever tool use "na mão" (como no módulo anterior): a mesma função Python que já resolve um problema interno pode, com um decorator, virar uma ferramenta exposta ao Claude — sem reescrever a lógica de validação.</p><p class="lang-en">For anyone moving from loose Python scripts to real AI tooling, FastMCP is a simpler entry point than writing tool use "by hand" (as in the earlier module): the same Python function that already solves an internal problem can, with one decorator, become a tool exposed to Claude — without rewriting the validation logic.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que usar <code>Field(description="...")</code> no parâmetro <code>doc_id</code>, em vez de deixar só o type hint <code>str</code>?</p><p class="quiz-question lang-en">Why use <code>Field(description="...")</code> on the <code>doc_id</code> parameter, instead of leaving just the <code>str</code> type hint?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a82')">Ver resposta</button>
+        <div class="answer" id="a82"><span class="lang-pt">O type hint (<code>str</code>) só garante o <strong>tipo</strong> do dado. A descrição em <code>Field</code> é o que vira a explicação do parâmetro no esquema gerado — é o texto que o <strong>Claude lê</strong> para entender o que exatamente colocar naquele campo (ex.: "id do documento a ser lido"), da mesma forma que uma boa descrição de parâmetro ajudava nas ferramentas manuais do módulo de Tool Use.</span><span class="lang-en">The type hint (<code>str</code>) only guarantees the data's <strong>type</strong>. The <code>Field</code> description is what becomes the parameter's explanation in the generated schema — it's the text <strong>Claude reads</strong> to understand exactly what to put in that field (e.g. "the id of the document to read"), the same way a good parameter description helped in the manual tools from the Tool Use module.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l82" onclick="toggleDone('l82')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L83 -->
+    <section class="lesson" id="lesson-l83">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Experiência Prática · Aula 03</span><span class="lang-en">Intro to Model Context Protocol · Hands-on Practice · Lesson 03</span></div>
+      <h2><span class="lang-pt">O inspetor de servidores</span><span class="lang-en">The Server Inspector</span></h2>
+      <div class="title-en"><span class="flag">EN</span>The Server Inspector</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Testar o servidor MCP sem precisar montar uma aplicação completa primeiro</div><div class="tagline lang-en">Testing the MCP server without needing to build a full application first</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O que é o MCP Inspector</span><span class="lang-en">What the MCP Inspector is</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É uma ferramenta de depuração baseada em navegador, incluída no SDK Python do MCP, usada para testar o servidor isoladamente — sem precisar conectar a uma aplicação completa (como o cliente/chatbot que o curso está construindo) a cada mudança.</p><p class="lang-en">It's a browser-based debugging tool, bundled with the MCP Python SDK, used to test the server in isolation — without needing to connect a full application (like the client/chatbot the course is building) on every change.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Como abrir</span><span class="lang-en">How to open it</span></h3>
+        <pre class="codeblock"><code>mcp dev mcp_server.py
+<span class="comment"># inicia um servidor local, geralmente em:</span>
+<span class="comment"># http://127.0.0.1:6274</span></code></pre>
+        <div class="i18n-pair"><p class="lang-pt">Na interface: botão <strong>"Connect"</strong> inicia a conexão com o servidor (o status muda de "Disconnected" para "Connected"); abas de navegação separam <strong>Resources</strong>, <strong>Tools</strong>, <strong>Prompts</strong>, entre outras.</p><p class="lang-en">In the interface: the <strong>"Connect"</strong> button starts the connection to the server (status changes from "Disconnected" to "Connected"); navigation tabs separate <strong>Resources</strong>, <strong>Tools</strong>, <strong>Prompts</strong>, and others.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">Fluxo de teste de uma ferramenta</span><span class="lang-en">Flow for testing a tool</span></h3>
+        <pre class="codeblock"><code>1. aba Tools -> clicar "List Tools"
+2. selecionar uma ferramenta (ex: read_doc_contents)
+3. preencher o parametro (ex: doc_id = "deposition.md")
+4. clicar "Run Tool"
+5. verificar sucesso e o retorno da ferramenta</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">💡</span><span class="lang-pt">Por que é uma peça central do fluxo</span><span class="lang-en">Why it's central to the workflow</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O inspetor <strong>mantém o estado do servidor entre chamadas</strong>, permitindo testar sequências (ex.: editar um documento e depois lê-lo, para confirmar a alteração). Isso viabiliza iteração rápida, teste de casos extremos e depuração em tempo real — sem precisar rodar o chatbot inteiro só para checar uma ferramenta nova.</p><p class="lang-en">The inspector <strong>keeps the server's state between calls</strong>, letting you test sequences (e.g. editing a document, then reading it, to confirm the change). This enables fast iteration, edge-case testing and real-time debugging — without needing to run the whole chatbot just to check one new tool.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (a bancada de testes antes da linha de montagem)</span><span class="lang-en">Analogy (the test bench before the assembly line)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É como testar uma peça isolada numa bancada de laboratório antes de instalá-la na linha de montagem inteira: você confirma que aquela peça específica funciona, sem precisar rodar o processo completo do produto final a cada ajuste.</p><p class="lang-en">It's like testing an isolated part on a lab bench before installing it on the full assembly line: you confirm that specific part works, without needing to run the whole finished-product process on every adjustment.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Ao prototipar um servidor MCP interno, o MCP Inspector evita ter que integrar com o Claude Code ou com um chatbot completo só para validar se uma ferramenta nova funciona — encurta bastante o ciclo de "escrever função → testar → corrigir" no início do desenvolvimento.</p><p class="lang-en">When prototyping an internal MCP server, the MCP Inspector avoids having to integrate with Claude Code or a full chatbot just to validate whether a new tool works — it considerably shortens the "write function → test → fix" cycle early in development.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que o MCP Inspector conseguir "manter o estado do servidor entre chamadas" é útil para testar a ferramenta <code>edit_document</code>?</p><p class="quiz-question lang-en">Why is the MCP Inspector's ability to "keep the server's state between calls" useful for testing the <code>edit_document</code> tool?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a83')">Ver resposta</button>
+        <div class="answer" id="a83"><span class="lang-pt">Porque testar uma edição de verdade exige uma <strong>sequência</strong> de duas chamadas: primeiro <code>edit_document</code> (para alterar o conteúdo), depois <code>read_doc_contents</code> (para confirmar que a alteração realmente ficou salva). Se o inspetor reiniciasse o estado a cada chamada, a segunda chamada nunca veria o efeito da primeira.</span><span class="lang-en">Because testing a real edit requires a <strong>sequence</strong> of two calls: first <code>edit_document</code> (to change the content), then <code>read_doc_contents</code> (to confirm the change actually stuck). If the inspector reset its state on every call, the second call would never see the effect of the first.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l83" onclick="toggleDone('l83')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L84 (PESQUISA - NÃO É AULA EM VÍDEO) -->
+    <section class="lesson" id="lesson-l84">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Experiência Prática · Aula 04</span><span class="lang-en">Intro to Model Context Protocol · Hands-on Practice · Lesson 04</span></div>
+      <h2><span class="lang-pt">Pesquisa de satisfação com o curso 📋</span><span class="lang-en">Course Satisfaction Survey 📋</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Course Satisfaction Survey</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Não é uma aula em vídeo — é um checkpoint de feedback pessoal</div><div class="tagline lang-en">Not a video lesson — it's a personal feedback checkpoint</div></div>
+
+      <div class="card">
+        <h3><span class="icon">i</span><span class="lang-pt">O que é este item</span><span class="lang-en">What this item is</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Este ponto do curso não traz conteúdo técnico: é um questionário de pesquisa de satisfação com 3 perguntas ("Course Satisfaction Survey - MCP"). Por ser uma opinião pessoal sobre a experiência com o curso, não há resposta a documentar aqui — o preenchimento é seu, quando quiser.</p><p class="lang-en">This point in the course carries no technical content: it's a 3-question satisfaction survey ("Course Satisfaction Survey - MCP"). Since it's a personal opinion about the course experience, there's no answer to document here — filling it in is up to you, whenever you'd like.</p></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l84" onclick="toggleDone('l84')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L85 -->
+    <section class="lesson" id="lesson-l85">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP · Aula 01 🛠</span><span class="lang-en">Intro to Model Context Protocol · Connecting MCP Clients · Lesson 01 🛠</span></div>
+      <h2><span class="lang-pt">Implementando um cliente</span><span class="lang-en">Implementing a Client</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Implementing a Client</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Construindo o lado cliente do MCP — normalmente você implementa só um dos lados</div><div class="tagline lang-en">Building the client side of MCP — normally you only implement one side</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">Client ou Server — não ambos (normalmente)</span><span class="lang-en">Client or Server — not both (normally)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Um projeto real tipicamente implementa <strong>só o cliente OU só o servidor</strong> MCP (o outro lado já existe, pronto). Este curso implementa os <strong>dois propositalmente</strong>, por motivos didáticos — para você entender a ponta a ponta antes de decidir qual lado vai construir na prática.</p><p class="lang-en">A real project typically implements <strong>only the client OR only the server</strong> side of MCP (the other side already exists, ready-made). This course implements <strong>both on purpose</strong>, for teaching reasons — so you understand the full end-to-end before deciding which side you'll build in practice.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">As duas peças do cliente MCP</span><span class="lang-en">The two pieces of an MCP client</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Uma classe própria <code>MCPClient</code>, criada para facilitar o uso da sessão, e a <strong>Client Session</strong> (parte do SDK Python), que é a conexão real com o servidor e precisa de <strong>gerenciamento cuidadoso de recursos</strong> — por isso fica encapsulada dentro de <code>MCPClient</code>, em vez de exposta diretamente.</p><p class="lang-en">A custom <code>MCPClient</code> class, built to make the session easier to use, and the <strong>Client Session</strong> (part of the Python SDK), which is the real connection to the server and needs <strong>careful resource management</strong> — that's why it stays encapsulated inside <code>MCPClient</code>, instead of being exposed directly.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Duas funções essenciais</span><span class="lang-en">Two essential functions</span></h3>
+        <pre class="codeblock"><code>async def list_tools(self):
+    result = await self.session().list_tools()
+    return result.tools
+
+async def call_tool(self, tool_name, tool_input):
+    result = await self.session().call_tool(tool_name, tool_input)
+    return result</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">🔁</span><span class="lang-pt">Como testar</span><span class="lang-en">How to test it</span></h3>
+        <pre class="codeblock"><code>uv run mcp_client.py   <span class="comment"># lista as ferramentas do servidor</span>
+uv run main.py          <span class="comment"># roda o chatbot completo</span>
+
+<span class="comment"># pergunta de teste: "What is the contents of the report.pdf document?"</span>
+<span class="comment"># fluxo: app pede ferramentas ao cliente -> ferramentas + pergunta vao</span>
+<span class="comment"># para o Claude -> Claude decide usar read_doc_contents -> app executa</span>
+<span class="comment"># a ferramenta via cliente -> resultado volta ao Claude -> resposta final</span></code></pre>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o cofre com a chave guardada)</span><span class="lang-en">Analogy (the safe with the key kept inside)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">A Client Session é como a chave de um cofre — poderosa, mas arriscada se ficar circulando solta pelo código. Encapsulá-la dentro de <code>MCPClient</code> é como guardar essa chave dentro de um cofre secundário com procedimento de abertura/fechamento controlado, em vez de deixá-la em qualquer gaveta.</p><p class="lang-en">The Client Session is like a safe's key — powerful, but risky if it circulates loosely through the code. Encapsulating it inside <code>MCPClient</code> is like keeping that key inside a secondary safe with a controlled open/close procedure, instead of leaving it in just any drawer.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Se a Faiston optar por consumir servidores MCP de terceiros (ex.: um futuro servidor MCP oficial de um parceiro homologado), este é exatamente o lado que precisaria ser construído: o cliente. Não seria necessário reimplementar o servidor do parceiro — só a "ponte" que conecta a aplicação interna a ele.</p><p class="lang-en">If Faiston chooses to consume third-party MCP servers (e.g. a future official MCP server from an accredited partner), this is exactly the side that would need to be built: the client. There would be no need to reimplement the partner's server — only the "bridge" that connects the internal application to it.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que a Client Session fica encapsulada dentro da classe <code>MCPClient</code>, em vez de ser usada diretamente?</p><p class="quiz-question lang-en">Why does the Client Session stay encapsulated inside the <code>MCPClient</code> class, instead of being used directly?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a85')">Ver resposta</button>
+        <div class="answer" id="a85"><span class="lang-pt">Porque a Client Session é a <strong>conexão real</strong> com o servidor e exige <strong>gerenciamento cuidadoso de recursos</strong> (abrir, manter e fechar a conexão corretamente). Encapsulá-la numa classe própria concentra essa responsabilidade delicada num só lugar, em vez de espalhar chamadas diretas à sessão pelo resto do código.</span><span class="lang-en">Because the Client Session is the <strong>real connection</strong> to the server and requires <strong>careful resource management</strong> (correctly opening, keeping and closing the connection). Encapsulating it in its own class concentrates that delicate responsibility in one place, instead of spreading direct session calls throughout the rest of the code.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l85" onclick="toggleDone('l85')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L86 -->
+    <section class="lesson" id="lesson-l86">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP · Aula 02</span><span class="lang-en">Intro to Model Context Protocol · Connecting MCP Clients · Lesson 02</span></div>
+      <h2><span class="lang-pt">Definindo recursos</span><span class="lang-en">Defining Resources</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Defining Resources</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Recursos buscam informação — parecido com um handler GET, não com uma ação</div><div class="tagline lang-en">Resources fetch information — similar to a GET handler, not an action</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O que são recursos</span><span class="lang-en">What resources are</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Recursos em servidores MCP expõem dados aos clientes, de forma parecida a um <strong>handler GET</strong> de um servidor HTTP — servem para <strong>buscar informação</strong>, não para executar ações (isso é papel das ferramentas).</p><p class="lang-en">Resources in MCP servers expose data to clients, similar to an HTTP server's <strong>GET handler</strong> — they're for <strong>fetching information</strong>, not for performing actions (that's the role of tools).</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">Exemplo motivador: mencionar documentos</span><span class="lang-en">Motivating example: mentioning documents</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">A funcionalidade de "mencionar" documentos com <code>@nome_do_doc</code> (da aula de Configuração do projeto) exige duas coisas: <strong>(1)</strong> listar todos os documentos disponíveis (para o autocomplete) e <strong>(2)</strong> buscar o conteúdo de um documento específico. Quando um documento é mencionado, seu conteúdo é <strong>injetado automaticamente no prompt</strong> enviado ao Claude — sem precisar de tool calls.</p><p class="lang-en">The "mention documents" feature with <code>@doc_name</code> (from the Project Setup lesson) needs two things: <strong>(1)</strong> listing every available document (for autocomplete) and <strong>(2)</strong> fetching a specific document's content. When a document is mentioned, its content is <strong>automatically injected into the prompt</strong> sent to Claude — no tool calls needed.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Fluxo e os dois tipos de recurso</span><span class="lang-en">Flow and the two resource types</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O cliente envia um <code>ReadResourceRequest</code> com uma URI, e o servidor responde com um <code>ReadResourceResult</code>. Existem dois tipos de recurso:</p><p class="lang-en">The client sends a <code>ReadResourceRequest</code> with a URI, and the server responds with a <code>ReadResourceResult</code>. There are two resource types:</p></div>
+        <pre class="codeblock"><code><span class="comment"># Direct Resource: URI estatica, sem parametros</span>
+@mcp.resource("docs://documents", mime_type="application/json")
+def list_docs():
+    return list(docs.keys())
+
+<span class="comment"># Templated Resource: URI com parametro {doc_id}</span>
+<span class="comment"># o SDK extrai o parametro automaticamente da URI</span>
+@mcp.resource("docs://documents/{doc_id}", mime_type="text/plain")
+def get_doc(doc_id: str):
+    return docs[doc_id]</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">3</span><span class="lang-pt">O papel do mime_type</span><span class="lang-en">The role of mime_type</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O <code>mime_type</code> orienta o cliente sobre como interpretar o retorno (<code>application/json</code>, <code>text/plain</code>, <code>application/pdf</code> etc.); o SDK serializa automaticamente. Para testar, o MCP Inspector mostra <strong>"Resources"</strong> (estáticos) e <strong>"Resource Templates"</strong> (parametrizados) em seções separadas.</p><p class="lang-en"><code>mime_type</code> guides the client on how to interpret the response (<code>application/json</code>, <code>text/plain</code>, <code>application/pdf</code>, etc.); the SDK serializes it automatically. To test it, the MCP Inspector shows <strong>"Resources"</strong> (static) and <strong>"Resource Templates"</strong> (parameterized) in separate sections.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (a estante de referência vs. o balcão de atendimento)</span><span class="lang-en">Analogy (the reference shelf vs. the service counter)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Um recurso é como consultar uma estante de referência: você pega o livro certo e lê — ninguém "faz" nada por você. Uma ferramenta é o balcão de atendimento, onde alguém executa uma ação a seu pedido. É por isso que recursos combinam tão bem com "trazer contexto" (@menção) e ferramentas com "executar algo".</p><p class="lang-en">A resource is like consulting a reference shelf: you grab the right book and read it — nobody "does" anything for you. A tool is the service counter, where someone performs an action on your request. That's why resources pair so well with "bringing in context" (@mention) and tools with "doing something".</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Um "Direct Resource" listando todos os procedimentos disponíveis, e um "Templated Resource" tipo <code>procedimentos://{codigo}</code> para buscar um específico, é literalmente o desenho de uma futura base de conhecimento interna com @menção — sem precisar de nenhuma ferramenta para o caso simples de "só ler o documento".</p><p class="lang-en">A "Direct Resource" listing every available procedure, plus a "Templated Resource" like <code>procedures://{code}</code> to fetch a specific one, is literally the blueprint for a future internal knowledge base with @mention — with no tool needed for the simple case of "just read the document".</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Qual a diferença entre um "Direct Resource" e um "Templated Resource"?</p><p class="quiz-question lang-en">What's the difference between a "Direct Resource" and a "Templated Resource"?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a86')">Ver resposta</button>
+        <div class="answer" id="a86"><span class="lang-pt">Um <strong>Direct Resource</strong> tem uma URI <strong>estática, sem parâmetros</strong> (ex.: <code>docs://documents</code>, que sempre retorna a mesma coisa — a lista de documentos). Um <strong>Templated Resource</strong> tem uma URI <strong>com parâmetro</strong> (ex.: <code>docs://documents/{doc_id}</code>), e o SDK extrai automaticamente esse parâmetro para passar à função — permitindo buscar um item específico, não uma lista fixa.</span><span class="lang-en">A <strong>Direct Resource</strong> has a <strong>static, parameter-free</strong> URI (e.g. <code>docs://documents</code>, which always returns the same thing — the document list). A <strong>Templated Resource</strong> has a URI <strong>with a parameter</strong> (e.g. <code>docs://documents/{doc_id}</code>), and the SDK automatically extracts that parameter to pass to the function — letting you fetch one specific item, not a fixed list.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l86" onclick="toggleDone('l86')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L87 -->
+    <section class="lesson" id="lesson-l87">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP · Aula 03</span><span class="lang-en">Intro to Model Context Protocol · Connecting MCP Clients · Lesson 03</span></div>
+      <h2><span class="lang-pt">Acesso a recursos</span><span class="lang-en">Accessing Resources</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Accessing Resources</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">O lado cliente da @menção: buscar o recurso e injetar o conteúdo no prompt</div><div class="tagline lang-en">The client side of @mention: fetching the resource and injecting content into the prompt</div></div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Implementando <code>read_resource</code></span><span class="lang-en">Implementing <code>read_resource</code></span></h3>
+        <pre class="codeblock"><code>import json
+from pydantic import AnyUrl
+
+async def read_resource(self, uri):
+    result = await self.session().read_resource(AnyUrl(uri))
+    resource = result.contents[0]
+
+    if isinstance(resource, TextResourceContents):
+        if resource.mimeType == "application/json":
+            return json.loads(resource.text)
+        return resource.text</code></pre>
+        <div class="i18n-pair"><p class="lang-pt">A função chama <code>session().read_resource(AnyUrl(uri))</code>, pega o primeiro item de <code>result.contents</code> e, se for texto (<code>TextResourceContents</code>), verifica o <code>mimeType</code>: se for <code>"application/json"</code>, faz <code>json.loads(resource.text)</code>; caso contrário, retorna o texto puro.</p><p class="lang-en">The function calls <code>session().read_resource(AnyUrl(uri))</code>, takes the first item from <code>result.contents</code> and, if it's text (<code>TextResourceContents</code>), checks <code>mimeType</code>: if it's <code>"application/json"</code>, it runs <code>json.loads(resource.text)</code>; otherwise, it returns the raw text.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">O que vem na resposta</span><span class="lang-en">What comes back in the response</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">A resposta do servidor inclui o <strong>conteúdo</strong>, o <strong>mime type</strong> e outros metadados — é a mesma estrutura definida no lado do servidor na aula anterior, só que agora consumida pelo cliente.</p><p class="lang-en">The server's response includes the <strong>content</strong>, the <strong>mime type</strong>, and other metadata — the same structure defined on the server side in the previous lesson, now consumed by the client.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">💬</span><span class="lang-pt">Na prática (CLI)</span><span class="lang-en">In practice (CLI)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Ao digitar <code>@</code>, o usuário vê uma lista de recursos disponíveis, seleciona um (setas + espaço) e o conteúdo é incluído <strong>diretamente no prompt</strong> enviado ao modelo — sem necessidade de tool calls adicionais, o que gera uma experiência mais fluida e respostas mais imediatas.</p><p class="lang-en">Typing <code>@</code> shows the user a list of available resources; they select one (arrows + space) and the content is included <strong>directly in the prompt</strong> sent to the model — no extra tool calls needed, which makes for a more fluid experience and more immediate responses.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (anexar o documento antes de enviar o e-mail)</span><span class="lang-en">Analogy (attaching the document before sending the email)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É como anexar um arquivo direto no corpo de um e-mail antes de enviar, em vez de mandar um link que o destinatário precisa clicar e esperar carregar. O conteúdo já chega "junto" — o Claude não precisa de uma etapa extra (tool call) para ir buscá-lo.</p><p class="lang-en">It's like attaching a file directly into an email's body before sending, instead of sending a link the recipient has to click and wait to load. The content arrives already "bundled in" — Claude doesn't need an extra step (a tool call) to go fetch it.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Essa é a diferença de experiência que faria um assistente interno "sentir" mais rápido: se @mencionar um procedimento já traz o conteúdo pronto (via recurso), a resposta chega mais rápido do que se o Claude precisasse primeiro chamar uma ferramenta para buscar aquele mesmo conteúdo.</p><p class="lang-en">This is the experience difference that would make an internal assistant "feel" faster: if @mentioning a procedure already brings the content ready (via a resource), the answer arrives faster than if Claude first had to call a tool to fetch that same content.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que a experiência de @mencionar um documento é mais "imediata" do que pedir ao Claude para usar uma ferramenta de leitura?</p><p class="quiz-question lang-en">Why is the experience of @mentioning a document more "immediate" than asking Claude to use a read tool?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a87')">Ver resposta</button>
+        <div class="answer" id="a87"><span class="lang-pt">Porque o conteúdo do recurso é buscado pelo <strong>cliente</strong> e injetado <strong>diretamente no prompt</strong> antes de a mensagem sequer chegar ao Claude — não existe uma rodada extra de "Claude decide chamar ferramenta → aguarda resultado → só então responde". Com uma ferramenta, essa rodada extra de ida e volta existe e adiciona latência.</span><span class="lang-en">Because the resource's content is fetched by the <strong>client</strong> and injected <strong>directly into the prompt</strong> before the message even reaches Claude — there's no extra round of "Claude decides to call a tool → waits for the result → only then answers". With a tool, that extra round trip exists and adds latency.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l87" onclick="toggleDone('l87')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L88 -->
+    <section class="lesson" id="lesson-l88">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP · Aula 04</span><span class="lang-en">Intro to Model Context Protocol · Connecting MCP Clients · Lesson 04</span></div>
+      <h2><span class="lang-pt">Definindo instruções (Prompts)</span><span class="lang-en">Defining Prompts</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Defining Prompts</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Templates pré-construídos e testados, em vez de escrever o prompt do zero a cada vez</div><div class="tagline lang-en">Pre-built, tested templates, instead of writing the prompt from scratch every time</div></div>
+
+      <div class="card">
+        <h3><span class="icon">⚠</span><span class="lang-pt">Atenção à tradução</span><span class="lang-en">A note on translation</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Nesta aula, <strong>"instruções"</strong> é a tradução usada pela plataforma para <strong>"prompts"</strong> do MCP — não confundir com "instruções do sistema" (system prompt) genéricas de outros módulos deste guia. Aqui, "instrução"/"prompt" é a terceira primitiva do MCP, ao lado de ferramentas e recursos.</p><p class="lang-en">In this lesson, <strong>"instruções"</strong> is the platform's translation for MCP's <strong>"prompts"</strong> — not to be confused with generic "system instructions" (system prompt) from other modules in this guide. Here, "instruction"/"prompt" is MCP's third primitive, alongside tools and resources.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">O que são</span><span class="lang-en">What they are</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Prompts em servidores MCP são <strong>templates pré-construídos e testados</strong> que o cliente pode usar em vez de escrever prompts do zero, entregando resultados mais consistentes e de melhor qualidade — o autor do servidor já validou o que funciona bem para aquela tarefa específica.</p><p class="lang-en">Prompts in MCP servers are <strong>pre-built, tested templates</strong> the client can use instead of writing prompts from scratch, delivering more consistent, higher-quality results — the server's author has already validated what works well for that specific task.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">2</span><span class="lang-pt">Exemplo prático: <code>/format doc_id</code></span><span class="lang-en">Practical example: <code>/format doc_id</code></span></h3>
+        <pre class="codeblock"><code>1. usuario digita "/" -> ve comandos disponiveis
+2. escolhe "format" e informa o doc_id
+3. Claude usa o prompt pre-construido para ler e reformatar
+4. resultado: markdown limpo, com headers, listas etc.</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Implementação com decorator</span><span class="lang-en">Implementation with a decorator</span></h3>
+        <pre class="codeblock"><code>@mcp.prompt(name="format", description="Reformata um documento em Markdown")
+def format_document(doc_id: str = Field(description="Id do documento")):
+    prompt = f"""Leia o documento {doc_id} e reformate seu
+conteudo em Markdown limpo (headers, listas etc).
+Use a ferramenta edit_document para salvar o resultado."""
+    return [base.UserMessage(prompt)]</code></pre>
+        <div class="i18n-pair"><p class="lang-pt">A função retorna uma <strong>lista de mensagens</strong> (aqui, uma única <code>base.UserMessage</code>) com instruções detalhadas para o Claude — incluindo a orientação de usar a ferramenta <code>edit_document</code> para de fato salvar o resultado.</p><p class="lang-en">The function returns a <strong>list of messages</strong> (here, a single <code>base.UserMessage</code>) with detailed instructions for Claude — including guidance to use the <code>edit_document</code> tool to actually save the result.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">✅</span><span class="lang-pt">Testável no Inspector, e os benefícios</span><span class="lang-en">Testable in the Inspector, and the benefits</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O MCP Inspector mostra exatamente quais mensagens seriam enviadas ao Claude, incluindo a interpolação de variáveis (o <code>doc_id</code> já preenchido no texto). Benefícios do padrão: <strong>consistência</strong>, uso do <strong>conhecimento especializado</strong> do autor do servidor, <strong>reutilização</strong> entre múltiplos clientes e <strong>manutenção centralizada</strong> (corrige num lugar, todos os clientes se beneficiam).</p><p class="lang-en">The MCP Inspector shows exactly which messages would be sent to Claude, including variable interpolation (the <code>doc_id</code> already filled into the text). Benefits of the pattern: <strong>consistency</strong>, using the server author's <strong>specialized knowledge</strong>, <strong>reuse</strong> across multiple clients, and <strong>centralized maintenance</strong> (fix it in one place, every client benefits).</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o modelo de documento da empresa)</span><span class="lang-en">Analogy (the company's document template)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É a diferença entre escrever um relatório do zero a cada vez e usar um <strong>modelo de documento</strong> já validado pela empresa: a estrutura e a qualidade mínima já estão garantidas, e quem usa o modelo só precisa preencher as partes variáveis.</p><p class="lang-en">It's the difference between writing a report from scratch every time and using a <strong>document template</strong> already validated by the company: the structure and minimum quality are already guaranteed, and whoever uses the template only needs to fill in the variable parts.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Um comando <code>/gerar-relatorio-sla codigo_cliente</code>, com um prompt pré-construído que já sabe exatamente qual estrutura de relatório a Faiston espera (sumário executivo, desenvolvimento, conclusões — o padrão da empresa), é um exemplo direto de onde Prompts do MCP se encaixariam melhor do que pedir ao usuário para escrever essa instrução toda vez.</p><p class="lang-en">A <code>/generate-sla-report client_code</code> command, with a pre-built prompt that already knows exactly which report structure Faiston expects (executive summary, body, conclusions — the company standard), is a direct example of where MCP Prompts would fit better than asking the user to write that whole instruction every time.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Por que um Prompt do MCP tende a gerar resultados mais consistentes do que pedir ao usuário para escrever a mesma instrução do zero a cada vez?</p><p class="quiz-question lang-en">Why does an MCP Prompt tend to produce more consistent results than asking the user to write the same instruction from scratch every time?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a88')">Ver resposta</button>
+        <div class="answer" id="a88"><span class="lang-pt">Porque o prompt já foi <strong>escrito e testado</strong> uma vez pelo autor do servidor, que tem conhecimento especializado sobre a tarefa — variações de redação do usuário (mais vago, mais direto, esquecendo um detalhe) deixam de afetar o resultado, já que o texto que realmente vai para o Claude é sempre o mesmo template, só com as variáveis preenchidas.</span><span class="lang-en">Because the prompt was already <strong>written and tested</strong> once by the server's author, who has specialized knowledge about the task — variations in how the user phrases things (vaguer, more direct, missing a detail) stop affecting the result, since the text that actually reaches Claude is always the same template, just with the variables filled in.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l88" onclick="toggleDone('l88')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L89 -->
+    <section class="lesson" id="lesson-l89">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Conectando Clientes MCP · Aula 05</span><span class="lang-en">Intro to Model Context Protocol · Connecting MCP Clients · Lesson 05</span></div>
+      <h2><span class="lang-pt">Instruções no cliente</span><span class="lang-en">Prompts in the Client</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Prompts in the Client</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Último passo na construção do cliente MCP: dar suporte a prompts</div><div class="tagline lang-en">The final step in building the MCP client: supporting prompts</div></div>
+
+      <div class="card">
+        <h3><span class="icon">&lt;/&gt;</span><span class="lang-pt">Duas funções</span><span class="lang-en">Two functions</span></h3>
+        <pre class="codeblock"><code>async def list_prompts(self):
+    result = await self.session().list_prompts()
+    return result.prompts
+
+async def get_prompt(self, prompt_name, args):
+    result = await self.session().get_prompt(prompt_name, args)
+    return result.messages
+
+<span class="comment"># args e um dicionario com os valores das variaveis do prompt</span>
+<span class="comment"># ex: {"doc_id": "plan.md"}</span></code></pre>
+        <div class="i18n-pair"><p class="lang-pt"><code>list_prompts()</code> chama <code>session().list_prompts()</code> e retorna <code>result.prompts</code>. <code>get_prompt(prompt_name, args)</code> chama <code>session().get_prompt(prompt_name, args)</code> e retorna <code>result.messages</code>, onde <code>args</code> é um dicionário com os valores das variáveis do prompt.</p><p class="lang-en"><code>list_prompts()</code> calls <code>session().list_prompts()</code> and returns <code>result.prompts</code>. <code>get_prompt(prompt_name, args)</code> calls <code>session().get_prompt(prompt_name, args)</code> and returns <code>result.messages</code>, where <code>args</code> is a dictionary with the prompt's variable values.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">💬</span><span class="lang-pt">Na prática (CLI)</span><span class="lang-en">In practice (CLI)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Ao digitar <code>/</code>, os prompts disponíveis aparecem como comandos. Ao escolher "format", por exemplo, é pedido que se selecione um documento, e o prompt completo (instruções + <code>doc_id</code>) é enviado ao Claude, que usa as ferramentas disponíveis para executar a tarefa.</p><p class="lang-en">Typing <code>/</code> shows the available prompts as commands. Choosing "format", for instance, prompts the user to select a document, and the complete prompt (instructions + <code>doc_id</code>) is sent to Claude, who uses the available tools to carry out the task.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">🔁</span><span class="lang-pt">Ciclo de vida de um prompt</span><span class="lang-en">A prompt's lifecycle</span></h3>
+        <pre class="codeblock"><code>1. autor do servidor escreve e testa o prompt
+2. define-o com @mcp.prompt no servidor
+3. o cliente pode solicita-lo a qualquer momento
+4. argumentos do cliente tornam-se parametros da funcao
+5. a funcao retorna mensagens formatadas, prontas para o modelo</code></pre>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (o cardápio de pratos prontos)</span><span class="lang-en">Analogy (the menu of ready-made dishes)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">O cliente listando e usando prompts é como um garçom entregando o cardápio: ele não inventa o prato, só apresenta as opções já testadas pela cozinha (o servidor) e leva o pedido (os argumentos) até quem vai preparar. O trabalho pesado de "criar a receita" já foi feito antes.</p><p class="lang-en">The client listing and using prompts is like a waiter handing over the menu: they don't invent the dish, they just present the options already tested by the kitchen (the server) and carry the order (the arguments) to whoever will prepare it. The heavy lifting of "creating the recipe" was already done beforehand.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Com <code>list_prompts()</code> e <code>get_prompt()</code> implementados no cliente, qualquer novo prompt criado no servidor (ex.: um novo comando de relatório) fica <strong>disponível automaticamente</strong> para todos os usuários do chatbot — sem precisar alterar uma linha do lado do cliente a cada novo comando.</p><p class="lang-en">With <code>list_prompts()</code> and <code>get_prompt()</code> implemented on the client, any new prompt created on the server (e.g. a new report command) becomes <strong>automatically available</strong> to every chatbot user — without needing to change a single line on the client side for each new command.</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Se o servidor ganhar um novo prompt <code>/resumir doc_id</code> amanhã, o código do cliente (<code>list_prompts</code>/<code>get_prompt</code>) precisa mudar para suportá-lo?</p><p class="quiz-question lang-en">If the server gains a new <code>/summarize doc_id</code> prompt tomorrow, does the client code (<code>list_prompts</code>/<code>get_prompt</code>) need to change to support it?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a89')">Ver resposta</button>
+        <div class="answer" id="a89"><span class="lang-pt">Não. <code>list_prompts()</code> e <code>get_prompt()</code> são <strong>genéricos</strong> — eles perguntam ao servidor quais prompts existem e como executá-los, em vez de ter cada prompt "hardcoded" no cliente. Um novo prompt no servidor aparece automaticamente na lista, sem exigir nenhuma mudança no código do cliente.</span><span class="lang-en">No. <code>list_prompts()</code> and <code>get_prompt()</code> are <strong>generic</strong> — they ask the server which prompts exist and how to run them, instead of having each prompt hardcoded into the client. A new prompt on the server automatically shows up in the list, with no client code changes required.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l89" onclick="toggleDone('l89')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L90 (AVALIAÇÃO FINAL - NÃO É AULA EM VÍDEO) -->
+    <section class="lesson" id="lesson-l90">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Avaliação e Conclusão · Aula 01</span><span class="lang-en">Intro to Model Context Protocol · Assessment and Wrap-up · Lesson 01</span></div>
+      <h2><span class="lang-pt">Avaliação final sobre MCP 📋</span><span class="lang-en">Final MCP Assessment 📋</span></h2>
+      <div class="title-en"><span class="flag">EN</span>Final MCP Assessment</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Não é uma aula em vídeo — é o questionário de avaliação para certificação</div><div class="tagline lang-en">Not a video lesson — it's the assessment quiz for certification</div></div>
+
+      <div class="card">
+        <h3><span class="icon">i</span><span class="lang-pt">O que é este item</span><span class="lang-en">What this item is</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Este ponto do curso é um questionário de avaliação com 7 perguntas ("Questionário de avaliação final sobre MCP"), usado para validar o aprendizado do módulo e registrar seu progresso/certificação. Não há resposta a documentar aqui — a avaliação deve ser feita por você, para valer como registro oficial do seu progresso.</p><p class="lang-en">This point in the course is a 7-question assessment ("Final MCP Assessment Quiz"), used to validate the module's learning and record your progress/certification. There's no answer to document here — the assessment needs to be taken by you, so it counts as an official record of your progress.</p></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l90" onclick="toggleDone('l90')">Marcar aula como revisada</button>
+    </section>
+
+    <!-- LESSON L91 -->
+    <section class="lesson" id="lesson-l91">
+      <div class="breadcrumb"><span class="lang-pt">Introdução ao Protocolo de Contexto do Modelo · Avaliação e Conclusão · Aula 02</span><span class="lang-en">Intro to Model Context Protocol · Assessment and Wrap-up · Lesson 02</span></div>
+      <h2><span class="lang-pt">Revisão MCP</span><span class="lang-en">MCP Review</span></h2>
+      <div class="title-en"><span class="flag">EN</span>MCP Review</div>
+      <div class="i18n-pair"><div class="tagline lang-pt">Fechando o curso: quem controla cada um dos três elementos básicos do MCP</div><div class="tagline lang-en">Closing out the course: who controls each of MCP's three basic elements</div></div>
+
+      <div class="card">
+        <h3><span class="icon">1</span><span class="lang-pt">Os três elementos, cada um controlado por uma parte diferente</span><span class="lang-en">The three elements, each controlled by a different part</span></h3>
+        <pre class="codeblock"><code>Ferramentas (Tools)   -> controladas pelo MODELO
+                          Claude decide quando chamar,
+                          e usa o resultado diretamente.
+                          Ex: "calcule a raiz quadrada de 3
+                          usando JavaScript" -> Claude escolhe
+                          uma ferramenta de execucao de codigo.
+
+Recursos (Resources)  -> controlados pela APLICACAO
+                          o codigo da aplicacao decide quando
+                          buscar e como usar, tipicamente para
+                          elementos de interface ou contexto.
+                          Ex: autocomplete de documentos, ou o
+                          botao "Adicionar do Google Drive".
+
+Instrucoes (Prompts)  -> controladas pelo USUARIO
+                          fluxos de trabalho predefinidos,
+                          acionados por uma acao do usuario
+                          (clique, menu, comando de barra).
+                          Ex: botoes de fluxo de trabalho
+                          abaixo do campo de chat no Claude.</code></pre>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">⚙</span><span class="lang-pt">Guia rápido de decisão</span><span class="lang-en">Quick decision guide</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Precisa dar <strong>novas capacidades</strong> ao Claude → use <strong>ferramentas</strong>. Precisa <strong>trazer dados</strong> para a interface ou dar contexto → use <strong>recursos</strong>. Quer criar <strong>fluxos predefinidos</strong> que o usuário aciona → use <strong>instruções (prompts)</strong>.</p><p class="lang-en">Need to give Claude <strong>new capabilities</strong> → use <strong>tools</strong>. Need to <strong>bring data</strong> into the interface or add context → use <strong>resources</strong>. Want to create <strong>predefined flows</strong> the user triggers → use <strong>prompts</strong>.</p></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="icon">🏁</span><span class="lang-pt">A conclusão do curso</span><span class="lang-en">The course's conclusion</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Resumo final: <strong>ferramentas servem ao modelo</strong> (Claude as controla), <strong>recursos servem à aplicação</strong> (o código da app as controla) e <strong>instruções/prompts servem aos usuários</strong> (quem os aciona é a pessoa usando o sistema). É a mesma conclusão do módulo MCP anterior deste guia — o protocolo é o mesmo, só o caminho até aqui foi mais prático e com mais código.</p><p class="lang-en">Final summary: <strong>tools serve the model</strong> (Claude controls them), <strong>resources serve the application</strong> (the app's code controls them), and <strong>prompts serve the users</strong> (the person using the system triggers them). It's the same conclusion as this guide's earlier MCP module — the protocol is the same, just the path here was more hands-on and code-heavy.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🔧</span><span class="lang-pt">Analogia (a mesma peça, vista de três ângulos)</span><span class="lang-en">Analogy (the same part, seen from three angles)</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">É como examinar a mesma máquina a partir de três postos de trabalho diferentes: quem opera (o modelo, com as ferramentas), quem monta o painel de controle (a aplicação, com os recursos) e quem aperta o botão final (o usuário, com os prompts). A máquina é uma só; o ângulo é que muda.</p><p class="lang-en">It's like examining the same machine from three different work stations: whoever operates it (the model, with tools), whoever builds the control panel (the application, with resources), and whoever presses the final button (the user, with prompts). It's one machine; only the angle changes.</p></div>
+      </div>
+
+      <div class="card analogy">
+        <h3><span class="icon">🏢</span><span class="lang-pt">Aplicação na Faiston</span><span class="lang-en">Application at Faiston</span></h3>
+        <div class="i18n-pair"><p class="lang-pt">Esse guia rápido de decisão (ferramentas/recursos/prompts) é o checklist mais direto para planejar qualquer servidor MCP interno na Faiston: antes de escrever uma linha de código, mapeie cada funcionalidade desejada contra essas três perguntas — quem precisa decidir usar isso: o modelo, a aplicação, ou o usuário?</p><p class="lang-en">This quick decision guide (tools/resources/prompts) is the most direct checklist for planning any internal MCP server at Faiston: before writing a single line of code, map each desired feature against these three questions — who needs to decide to use this: the model, the application, or the user?</p></div>
+      </div>
+
+      <div class="quiz">
+        <h3><span class="lang-pt">✅ Verificação rápida</span><span class="lang-en">✅ Quick check</span></h3>
+        <div class="i18n-pair"><p class="quiz-question lang-pt">Um botão de fluxo de trabalho abaixo do campo de chat do Claude ilustra qual dos três elementos do MCP, e por quê?</p><p class="quiz-question lang-en">A workflow button below Claude's chat field illustrates which of the three MCP elements, and why?</p></div>
+        <button class="reveal-btn" onclick="toggleAnswer('a91')">Ver resposta</button>
+        <div class="answer" id="a91"><span class="lang-pt">Ilustra uma <strong>Instrução/Prompt</strong>, porque é o <strong>usuário</strong> quem decide acioná-lo (com um clique) — não é o modelo decidindo sozinho (isso seria uma ferramenta) nem a aplicação buscando dado de contexto por conta própria (isso seria um recurso). É um fluxo predefinido que só começa quando a pessoa aperta o botão.</span><span class="lang-en">It illustrates a <strong>Prompt</strong>, because it's the <strong>user</strong> who decides to trigger it (with a click) — it's not the model deciding on its own (that would be a tool), nor the application fetching context data by itself (that would be a resource). It's a predefined flow that only starts when the person presses the button.</span></div>
+      </div>
+
+      <button class="mark-btn" id="mark-l91" onclick="toggleDone('l91')">Marcar aula como revisada</button>
+    </section>
+
     <div class="footer-note">Este guia é atualizado conforme novas aulas são estudadas. Peça para o Claude adicionar a próxima aula quando estiver pronto.</div>
 
   </main>
@@ -7019,7 +7791,21 @@ AGENTES
     l74: false,
     l75: false,
     l76: false,
-    l77: false
+    l77: false,
+    l78: false,
+    l79: false,
+    l80: false,
+    l81: false,
+    l82: false,
+    l83: false,
+    l84: false,
+    l85: false,
+    l86: false,
+    l87: false,
+    l88: false,
+    l89: false,
+    l90: false,
+    l91: false
   };
 
   const LANG_HINTS = {
